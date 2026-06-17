@@ -1,0 +1,1714 @@
+PANDUAN
+PENYUSUNAN
+TUGAS AKHIR
+AKADEMI MANAJEMEN DAN INFORMATIKA KOMPUTER
+(AMIK) POLIBISNIS
+2025
+
+KATA PENGANTAR
+Puji syukur ke hadirat Tuhan Yang Maha Esa, atas rahmat dan karunia
+Nya, buku Panduan Penyusunan Tugas Akhir pada AMIK Polibisnis ini dapat
+diselesaikan.
+Panduan ini disusun untuk memberikan arahan yang jelas dan sistematis bagi
+mahasiswa dalam melaksanakan, menyusun, dan menyelesaikan Tugas Akhir
+sebagai salah satu syarat akademik untuk memperoleh gelar Ahli Madya
+Komputer. Tugas Akhir bukan hanya sebagai bentuk evaluasi akhir, tetapi juga
+sebagai sarana bagi mahasiswa untuk menerapkan ilmu pengetahuan,
+keterampilan, dan kompetensi yang telah dipelajari selama masa studi di AMIK
+Polibisnis.
+Dalam panduan ini dijelaskan berbagai ketentuan yang mencakup prosedur
+pengajuan, format penulisan, tata cara bimbingan, hingga proses ujian Tugas
+Akhir. Dengan adanya panduan ini, diharapkan mahasiswa dapat menyusun Tugas
+Akhir secara lebih terarah, sesuai dengan standar akademik dan etika ilmiah yang
+berlaku di AMIK Polibisnis.
+Kami menyadari bahwa panduan ini masih memiliki keterbatasan,
+sehingga kritik dan saran yang membangun sangat kami harapkan demi
+penyempurnaan di masa mendatang.
+Akhir kata, semoga buku panduan ini dapat memberikan manfaat dan
+menjadi pedoman yang efektif bagi mahasiswa, dosen pembimbing, serta pihak
+terkait dalam pelaksanaan Tugas Akhir.
+Perdagangan,  10 Oktober 2025
+Tim Penyusun
+i
+
+ii
+
+DAFTAR ISI
+
+KATA PENGANTAR ............................................................................................. i
+DAFTAR ISI ........................................................................................................... ii
+DAFTAR GAMBAR ............................................................................................. iv
+BAB I  PENDAHULUAN ...................................................................................... 1
+1.1. Latar Belakang ...................................................................................... 1
+1.2. Pengertian Tugas Akhir ........................................................................ 2
+1.3. Tujuan Penulisan Tugas Akhir ............................................................. 2
+1.4. Isi dan Materi Tugas Akhir ................................................................... 3
+1.5. Syarat Pengajuan Tugas Akhir ............................................................. 3
+1.6. Mekanisme Pengajuan Judul Tugas Akhir ........................................... 3
+1.7. Dosen Pembimbing, Bimbingan Tugas Akhir dan Batas Waktu.......... 4
+1.8. Tanggung Jawab Pembimbing .............................................................. 5
+1.9. Penetapan Pembimbing ......................................................................... 6
+1.10. Proses Pembimbingan Tugas Akhir .................................................. 7
+1.11. Prosedur Pelaksanaan Bimbingan Tugas Akhir ................................ 7
+1.12. Sidang Meja Hijau............................................................................. 8
+1.13. Sistem Penilaian ................................................................................ 9
+1.14. Perbaikan Laporan Tugas Akhir Setelah Ujian Tugas Akhir ......... 11
+1.15. Pengumpulan Tugas Akhir .............................................................. 11
+1.16. Jenis-Jenis Penelitian ...................................................................... 11
+1.17. Alur Pengajuan Judul Tugas Akhir ................................................. 13
+1.18. Alur Pelaksanaan Proses Bimbingan .............................................. 14
+1.19. Alur Pelaksanaan Sidang Meja Hijau ............................................. 15
+BAB II  FORMAT PENULISAN PROPOSAL TUGAS AKHIR ....................... 16
+2.1. Bagian Depan ...................................................................................... 16
+2.1.1 Cover / Halaman Sampul Depan ............................................. 16
+2.1.2 Halaman Judul (Sampul Dalam) .............................................. 16
+2.1.3 Kata Pengantar ......................................................................... 16
+2.1.4 Abstrak/ Abstract ..................................................................... 16
+2.1.5 Daftar Isi .................................................................................. 17
+
+iii
+
+2.1.6 Daftar Tabel ............................................................................. 17
+2.1.7 Daftar Gambar ......................................................................... 17
+2.1.8 Daftar Lampiran (jika ada) ...................................................... 17
+2.2. Bagian Isi (Teks) ................................................................................. 17
+2.3. Bagian Akhir ....................................................................................... 19
+BAB III  FORMAT PENULISAN LAPORAN TUGAS AKHIR ........................ 21
+3.1. Struktur Penulisan Tugas Akhir .......................................................... 21
+3.1.1. Bagian Depan (Awal) .............................................................. 21
+3.1.2. Bagian Isi (Teks) ...................................................................... 24
+3.1.3. Bagian Akhir ............................................................................ 27
+3.2. Bahan dan Ukuran Kertas ................................................................... 28
+3.3. Aturan Pengetikan Lapoan Tugas Akhir ............................................ 28
+3.4. Aturan Penomoran .............................................................................. 30
+3.5. Aturan Penulisan Tabel ....................................................................... 31
+3.6. Aturan Penulisan Gambar/ Bagan....................................................... 32
+3.7. Aturan Penulisan Huruf Miring .......................................................... 33
+3.8. Referensi/ Aturan Penulisan Sumber Rujukan ................................... 33
+
+
+
+
+iv
+
+DAFTAR GAMBAR
+Gambar 1. 1. Alura Pengajuan Judul .................................................................... 13
+Gambar 1. 2. Alur Pelaksanaan Proses Bimbingan .............................................. 14
+Gambar 1. 3. Alur Pelaksanaan Sidang Meja Hijau ............................................. 15
+
+
+
+v
+
+DAFTAR TABEL
+
+Tabel 3. 1 Data Alternatif dan Kriteria ................................................................. 32
+BAB I
+PENDAHULUAN
+1.1. Latar Belakang
+Penyelesaian studi adalah suatu aktivitas akademis pada akhir masa studi di
+perguruan tinggi yang harus ditempuh oleh setiap mahasiswa untuk dapat
+dinyatakan lulus dalam jenjang tertentu. Aktivitas ini merupakan muara dari
+seluruh aktivitas akademis sebelumnya yang akan menunjukkan tingkat
+penguasaan kompetensi yang harus dimiliki. mahasiswa yang akan meyelesaikan
+studi dihadapkan pada pilihan jalur yang dianggap paling sesuai dengan
+kemampuannya. Banyak hal yang dijadikan pertimbangan untuk menentukan
+pilihan, mulai dari waktu penyelesaian, biaya yang dikeluarkan dan sampai pada
+manfaat yang dapat diperoleh dari setiap pilihan itu.
+Mahasiswa yang akan menyelesaikan studi dengan jalur tugas akhir memiliki
+beberapa jenis penelitian dalam menyelesaikan Tugas Akhirnya, seperti:
+penelitian kuantitatif, kualitatif, evaluative, action research, riset dan
+pengembangan. Masing-masing jenis penelitian memiliki karakteristik yang
+berbeda yang penggunaannya sangat tergantung pada jenis permasalahan yang
+akan diteliti.
+Banyaknya jenis penelitian menyebabkan pada saat proses bimbingan dan
+penelitian bahkan pada saat ujian, seringkali terjadi perbedaan pendapat antar
+pembimbing atau antara pembimbing dengan penguji, baik menyangkut masalah
+teknis penulisan maupun masalah substansi dan metodologi penelitian. Perbedaan
+ini biasanya berakibat pada terhambatnya mahasiswa dalam menyelesaikan Tugas
+Akhirnya dan pada akhirnya tidak dapat menyelesaikan studinya sesuai rencana.
+Berdasarkan pengalaman tersebut, maka dipandang perlu membuat sebuah
+panduan yang dapat dijadikan acuan oleh semua pihak tentang berbagai hal yang
+berkaitan dengan proses penyelesaian studi mahasiswa melalui jalur Tugas Akhir.
+Panduan penulisan ini disusun berdasarkan referensi-referensi yang selama ini
+dijadikan acuan dikalangan perguruan tinggi.
+1
+1.2. Pengertian Tugas Akhir
+Tugas Akhir dapat diartikan sebagai karya tulis yang disusun oleh seorang
+mahasiswa yang telah menyelesaikan perkuliahan lima semester, dibimbing oleh
+Dosen Pembimbing Utama (I) dan Dosen Pembimbing Pendamping (II) sebagai
+salah satu persyaratan untuk mencapai Gelar Pendidikan Diploma (D3).
+1.3. Tujuan Penulisan Tugas Akhir
+Secara umum, Tugas Akhir merupakan karya tulis ilmiah sebagai salah satu hasil
+proses pengembangan intelektual mahasiswa secara mandiri dan sesuai dengan
+ketentuan yang telah ditetapkan dibawah bimbingan. Tugas Akhir merupakan
+salah satu syarat untuk menyelesaikan pendidikan program Diploma (D3) yang
+memiliki bobot 4 sks. Penulisan Tugas Akhir harus memenuhi syarat-syarat
+penulisan ilmiah, yaitu objektif, metodologis, sistematis, komunikatif dan bebas
+plagiat.
+Tujuan dalam Penulisan Tugas Akhir adalah memberikan pemahaman terhadap
+mahasiswa agar dapat berpikir secara logis dan ilmiah dalam menguraikan dan
+membahas suatu permasalahan serta dapat menuangkan secara sistematis dan
+terstruktur. Penulisan Tugas Akhir bertujuan secara umum untuk :
+1) Mengidentifikasi dan merumuskan masalah yang dijadikan objek
+penulisan;
+2) Menentukan jenis penelitian yang sesuai dengan tujuan penelitian;
+3) Menggunakan teori yang relevan dengan permasalahan dan
+mengoperasionlisasikan konsep;
+4) Memilih dan menggunakan metode penelitian yang relevan dengan
+permasalahan;
+5) Menyajikan dan menganalisis data secara cermat, tepat, dan benar;
+6) Menuliskan hasil penelitian secara sistematis dan logis, sesuai dengan
+format dan etika ilmu pengetahuan.
+2
+1.4. Isi dan Materi Tugas Akhir
+Isi dari Penulisan Tugas Akhir diharapakan dapat memenuhi aspek-aspek di
+bawah ini:
+1) Relevan dengan Program Studi dari mahasiswa yang bersangkutan
+2) Mempuanyai pokok permasalahan yang jelas.
+3) Masalah dibatasi, sesempit mungkin.
+4) Pokok permasalahan harus diusahakan yang terbaru.
+5) Tidak ada unsur plagiat.
+1.5. Syarat Pengajuan Tugas Akhir
+A. Akademik :
+1) Sudah melaksanakan PKL dan sudah menyerahkan laporan PKL ke
+Program Studi serta sudah mendapatkan nilai.
+2) Tidak ada nilai D dan E.
+B. Administrasi:
+1) Memiliki Kartu Hasil Studi (dari semester satu sampai semester empat)
+2) Memiliki Kartu Rencana Studi (dari semester satu sampai terakhir).
+3) Terdaftar sebagai mahasiswa yang aktif dibuktikan oleh KRS (Kartu
+Rencana Studi).
+4) Tidak memiliki tunggakan uang kuliah untuk semester sebelumnya.
+5) Membayar uang bimbingan Tugas Akhir.
+6) Sudah membayar uang kuliah semester 5 (lima).
+1.6. Mekanisme Pengajuan Judul Tugas Akhir
+1) Mahasiswa membayar uang bimbingan.
+2) Penentuan dosen pembimbing oleh prodi.
+3) Mahasiswa mencari topik sendiri dan melakukan konsultasi topik yang
+diinginkan sesuai dengan bidang keilmuan kepada Dosen Pembimbing 1
+(satu) Tugas Akhir.
+4) Mahasiswa mengisi dan mengajukan judul atau topik Tugas Akhir melalui
+form   pengajuan   judul   Tugas   Akhir   online ke google form.
+3
+5) Verifikasi dan Validasi judul Tugas Akhir oleh Ka. Prodi ( penyesuaian
+judul Tugas Akhir dengan Visi dan Misi AMIK Polibisnis ).
+6) Apabila judul yang diajukan mahasiswa ditolak, maka mahasiswa
+mengajukan judul kembali dan konfirmasi ke Pembimbing 1 dan jika
+diterima (ACC) maka lanjut ke proses berikutnya.
+7) Judul yang telah disetujui/di ACC oleh Pembimbing 1 dan menyerahkan
+bukti tersebut yang sudah dimasukan dalam map.
+8) Bukti judul akan ditandatangani oleh Ketua Program Studi dan bukti
+tersebut berupa surat tugas yang sudah disertakan dengan Dosen
+Pembimbing 1 dan 2.
+1.7. Dosen Pembimbing, Bimbingan Tugas Akhir dan Batas Waktu
+Pembimbing adalah orang yang ditunjuk dan ditugaskan untuk membimbing
+mahasiswa dalam menyusun Tugas Akhir, mulai dari merancang, melaksanakan
+sampai pada menyusun laporan hasil penelitian. Penunjukan dan penugasan dosen,
+proses bimbingan dan waktu bimbingan berdasarkan aturan sebagai berikut :
+1) Jumlah pembimbing Tugas Akhir adalah 2 (dua) orang terdiri dari Dosen
+Pembimbing Utama (1) dan Dosen Pembimbing Pendamping (2).
+2) Bagi pembimbing utama dan pembimbing pendamping memiliki jabatan
+fungsional minimal Asisten Ahli.
+3) Dalam melaksanakan bimbingan, Dosen Pembimbing Pendamping (2)
+selalu berkonsultasi dengan Dosen Pembimbing Utama (1).
+4) Dosen Pembimbing Tugas Akhir harus memiliki kompetensi dalam teknik
+penulisan Tugas Akhir, dan metodologi penelitian.
+5) Jangka waktu penyusunan Tugas Akhir maksimum 1 (satu) Semester, jika
+dalam jangka waktu Tugas Akhir tersebut belum dapat diselesaikan, maka
+mahasiswa wajib mengajukan permohonan perpanjangan Tugas Akhir
+sebanyak 1 (satu) kali kepada Ketua Program Studi dengan diketahui
+dosen pembimbing (dengan mengisi form pengajuan perpanjangan
+penyelesaian Tugas Akhir), selanjutnya mahasiswa melajutkannya pada
+semester berikutnya dengan mencatatkan mata kuliah Tugas Akhir pada
+KRS, dan nilai Tugas Akhir pada semester sebelumnya dianggap nihil.
+4
+6) Jika ternyata memasuki semester ke 3 (tiga), penyusunan Tugas Akhir
+belum juga selesai, maka mahasiswa harus mengajukan ulang judul Tugas
+Akhir dan objek penelitian baru disertai kartu konsultasi Tugas Akhir yang
+terdahulu kepada Ketua Program Studi.
+7) Proses bimbingan Tugas Akhir minimal 8 (delapan) kali kepada Dosen
+Pembimbing Utama dan Dosen Pembimbing Pendamping.
+8) Jika jumlah bimbingan kurang dari 8 (delapan), maka Tugas Akhir
+tersebut dianggap tidak layak untuk dilanjutkan dalam sidang meja hijau.
+9) Tidak boleh ada intervensi dan hal-hal yang tidak sesuai dengan Peraturan
+dan Perundang-undangan serta peraturan akademik yang berlaku di
+lingkungan AMIK Polibisnis.
+10) Mahasiswa wajib mengikuti semua yang diperintahkan oleh pembimbing
+Tugas Akhir, sejauh yang diminta tersebut untuk meningkatkan kualitas
+dari Tugas Akhir.
+11) Proses bimbingan Tugas Akhir harus dilakukan secara objektif, tanpa
+melihat Suku, Agama, Ras, Antar Golongan dan lainnya.
+1.8. Tanggung Jawab Pembimbing
+Tanggung Jawab Pembimbing Utama (1) adalah:
+1)
+2)
+3)
+4)
+5)
+6)
+Mengarahkan mahasiswa dalam membangun kerangka dasar permasalahan
+yang dijadikan dasar pembuatan Tugas Akhir.
+Membimbing mahasiswa dalam pelaksanaan Tugas Akhir.
+Mengarahkan mahasiswa dalam penyesuaian konten Tugas Akhir yang
+sedang diteliti.
+Membimbing mahasiswa dalam menulis Tugas Akhir.
+Melakukan bimbingan teknis dari isi Tugas Akhir termasuk melakukan tes
+program/alat (software dan hardware).
+Mengesahkan bahwa Tugas Akhir mahasiswa yang dibimbing dinyatakan
+layak atau tidak untuk lanjut mengikuti Sidang Meja Hijau.
+Tanggung Jawab Pembimbing Pendamping (2) adalah:
+5
+1) Membantu pembimbing utama dalam melaksanakan bimbingan Tugas
+Akhir.
+2) Melakukan bimbingan tata tulis dari Tugas Akhir sesuai dengan Panduan
+Penulisan Laporan Tugas Akhir (lihat bab penulisan Tugas Akhir) sesuai
+dengan yang sudah ditetapkan oleh Program Studi.
+3) Tidak boleh merubah konten Tugas Akhir yang bertentangan dengan
+konten yang sudah di setujui oleh Pembimbing Utama (1).
+4) Selalu koordinasi dengan pembimbing utama jika ada perubahan yang
+menyangkut konten dari Tugas Akhir/Penelitian.
+5) Mengesahkan bahwa Tugas Akhir mahasiswa yang dibimbing dinyatakan
+layak atau tidak untuk lanjut mengikuti ujian Sidang Meja Hijau.
+1.9. Penetapan Pembimbing
+1) Pembimbing Utama (1) dan Pembimbing Pendamping (2) adalah Dosen
+Tetap/DPK dan DPK yang mendapat izin dari Kopertis, yang diangkat
+berdasarkan Surat Keputusan (SK) Direktur AMIK Polibisnis
+berdasarkan usulan Ketua Program Studi dan Hasil Verifikasi Wakil
+Direktur 1 Bidang Akademik.
+2) Mahasiswa tidak diizinkan mengganti dosen pembimbing kecuali atas
+pertimbangan tertentu dan disetujui oleh Ketua Program Studi.
+3) Bila terjadi kondisi yang memaksa, dosen pembimbing dapat mengajukan
+pengunduran diri secara tertulis sebagai pembimbing Tugas Akhir
+mahasiswa. Surat pengunduran diri disampaikan secara tertulis kepada
+Ketua Program Studi.
+4) Ketua Program Studi dapat mengganti Pembimbing Tugas Akhir
+mahasiswa apabila dinilai pembimbing tidak sanggup menjalankan
+tugasnya karena kondisi yang memaksa seperti: sakit yang berkepanjangan,
+melanjutkan studi, pensiun, meninggal dunia, penugasan keluar lebih dari 1
+(satu) bulan, dan sebagainya.
+5) Pembimbing Tugas Akhir tidak dapat diganti, jika tidak memenuhi
+persyaratan sesuai dengan point (3 dan 4).
+6
+1.10. Proses Pembimbingan Tugas Akhir
+Mekanisme penyusunan Tugas Akhir dilakukan dengan prosedur sebagai berikut:
+1) Mahasiswa wajib menghadap pembimbing paling lambat seminggu setelah
+ditetapkan dosen pembimbing dengan membawa surat tugas penetapan dosen
+pembimbing yang ditanda-tangani oleh Ketua Program Studi.
+2) Mahasiswa harus melaksanakan proses pembimbingan dalam jangka waktu
+satu semester. Jika dalam waktu yang telah ditentukan tidak ada kemajuan,
+maka dosen pembimbing Tugas Akhir harus mengisi form rekomendasi untuk
+keberlanjutan penyelesaian Tugas Akhir.
+3) Untuk setiap kali pelaksanaan bimbingan, mahasiswa wajib mengisi lembar
+konsultasi yang ditanda-tangani oleh dosen pembimbing.
+4) Pergantian Dosen Pembimbing :
+a)
+Mahasiswa dapat mengajukan penggantian dosen pembimbing dengan
+mengisi form permohonan kepada Kaprodi, apabila terjadi salah satu
+dari hal-hal berikut pada dosen pembimbing :
+i.
+Meninggal dunia
+ii.
+iii.
+Sakit, sehingga yang bersangkutan harus istirahat panjang
+Cuti diluar tanggungan instansi.
+iv. Pindah tugas
+b) Dosen Pembimbing dapat mengajukan permohonan pengunduran diri
+secara tertulis sebagai dosen pembimbing apabila terjadi salah satu dari
+hal berikut:
+i.
+Sakit sehingga yang bersangkutan harus istirahat panjang
+ii.
+Cuti diluar tanggungan instansi
+iii. Pindah tugas
+iv. Tidak sanggup membimbing mahasiswa.
+5) Kaprodi mengeluarkan surat tugas dosen pembimbing pengganti.
+6) Mahasiswa dapat melanjutkan kembali proposal Tugas Akhir dibawah
+bimbingan dosen pembimbing pengganti.
+1.11. Prosedur Pelaksanaan Bimbingan Tugas Akhir
+7
+1) Bimbingan dilaksanakan dalam bentuk tatap muka minimal 8 (delapan) kali.
+Sebagai bentuk pelengkap/penunjang, aktifitas ini dapat dilakukan dengan
+menggunakan jalur komunikasi yang legal (misalnya internet). Jika
+menggunakan media internet seperti email dan media lainnya. Mahasiswa
+tersebut harus mencetak dan melampirkan bukti bimbingan online tersebut.
+2) Dosen pembimbing 1 wajib menguji produk (hardware dan software) yang
+dihasilkan mahasiswa sesuai dengan judul Tugas Akhir, selanjutnya mengisi
+form persetujuan pengujian produk (minta di prodi). Jika terjadi revisi
+program atau alat maka dilakukan proses bimbingan kembali.
+3) Bimbingan terus dilaksanakan hingga selesai (bab 1-6) dalam bentuk laporan
+Tugas Akhir yang telah ditandatangani oleh kedua pembimbing dan Ketua
+Program Studi. Selanjutnya mahasiswa berhak mengikuti tahap berikutnya
+yaitu Sidang Meja Hijau.
+1.12. Sidang Meja Hijau
+Mekanisme sidang Tugas Akhir mengikuti prosedur sebagai berikut:
+1) Sudah menyelesaikan Tugas Akhir dibuktikan dengan lembar pengesahan
+yang ditandatangani oleh Seluruh Pembimbing dan Ketua Program Studi.
+2) Sudah menyelesaikan produk berupa software atau hardware yang sesuai
+dengan judul yang diangkat dibuktikan dengan lembar penilaian uji
+software/hardware (form minta di prodi) yang sudah ditanda-tangani oleh
+pembimbing 1 (satu).
+3) Sudah Menyelesaikan kewajiban administrasi keuangan dengan melampirkan
+bukti pembayaran.
+4) Sudah Menyelesaikan administrasi perpustakaan (penyerahan buku) yang
+berkaitan dengan judul Tugas Akhir.
+5) Aturan berpakaian; Peserta ujian harus menggunakan setelan jas, celana
+hitam, baju kemeja putih (bagi laki-laki), rok dibawah lutut dengan setelan
+blezer (wanita) dan bagi wanita muslim wajib menggunakan jilbab.
+6) Tugas Akhir yang akan diajukan dalam sidang harus digandakan 4 (empat)
+eksemplar tanpa dijilid, diserahkan ke Program Studi paling lambat 1 (satu)
+minggu sebelum pelaksanaan sidang Tugas Akhir.
+8
+7) Peserta menyediakan sendiri perlengkapan sidang Tugas Akhir (PC/Laptop,
+spidol, pena, laser pointer dan lain-lain).
+8) Peserta telah menyalakan LCD-Infocus, Kipas/AC sebelum ruangan
+digunakan.
+9) Mengikuti jadwal ujian Tugas Akhir sesuai dengan jadwal yang telah
+ditentukan.
+10) Sidang dapat dibatalkan oleh Penguji, jika peserta sidang tidak melengkapi
+syarat- syarat yang sudah ditentukan.
+11) Penguji memiliki hak untuk memberikan nilai terhadap Tugas Akhir
+mahasiswa tanpa ada intervensi dari pihak manapun.
+12) Nilai Tugas Akhir dianggap Lulus jika mendapatkan nilai minimal B.
+13) Peserta Wajib Membuat Pernyataan hasil penelitian (Tugas Akhir)
+merupakan hak dari AMIK Polibisnis dan AMIK Polibisnis memiliki hak
+untuk publikasi hasil penelitian tersebut, dengan ketentuan sesuai dengan
+yang ada di dalam pernyataan (minta form pernyataan ke prodi).
+14) Peserta menyerahkan dokumen Tugas Akhir ke Biro Akademik AMIK
+Polibisnis.
+1.13. Sistem Penilaian
+Nilai akhir Tugas Akhir diperoleh dari hasil penilaian laporan Tugas Akhir
+dan unjuk kerja (performance) mahasiswa saat Sidang Tugas Akhir. Komponen
+penilaian Tugas Akhir meliputi:
+1) Struktur, bahasa, dan logika penulisan
+2) Kedalaman dan keluasan teori keilmuan yang relevan
+3) Relevansi teori dengan masalah
+4) Argumentasi teoritis dalam penyusunan kerangka berpikir.
+5) Teknik pengumpulan dan keabsahan instrumen analisis data.
+6) Orisinalitas.
+7) Pembahasan hasil penelitian, penarikan kesimpulan dan pengajuan saran.
+8) Penyajian materi dan penguasaan materi saat ujian sidang meja hijau.
+9) Keberhasilan program/projek yang telah dibuat.
+9
+Komponen penilaian Tugas Akhir meliputi: inovasi, produktivitas, dan
+kegunaan penulisan laporan. Nilai akhir Tugas Akhir didasarkan pada kriteria
+berikut :
+1) Penentuan Skor menggunakan Skala 100.
+2) Pemberian nilai hasil ujian Tugas Akhir didasarkan pada kriteria berikut :
+Tingkat
+Penguasaan
+Nilai
+Huruf
+Bobot
+Predikat
+Keterangan
+80% - 100%
+A
+4
+70% - 79%
+Sangat Baik
+B
+3
+Lulus
+60% - 69%
+Baik
+C
+2
+Lulus
+55% - 59%
+Cukup
+D
+1
+Tidak Lulus
+<55%
+Kurang
+E
+Tidak Lulus
+0
+Keterangan :
+Tidak Lulus
+Tidak Lulus
+Nilai Hasil Ujian Tugas Akhir minimal B
+*) Nilai tingkat penguasaan >= 0,5 dibulatkan ke atas.
+3) Mahasiswa dinyatakan lulus ujian Tugas Akhir apabila :
+a. Tugas Akhir yang diujikan merupakan hasil karya otentik yang dibuat dan
+diselesaikan sendiri. Apabila ditemukan bukti bahwa Tugas Akhir yang
+ditulis merupakan duplikasi, jiplakan, atau terjemahan hasil karya orang lain,
+maka dianggap sebagai pelanggaran akademik dan mahasiswa harus
+mengajukan judul baru.
+b. Memperoleh nilai minimal B.
+c. Telah diperbaiki Tugas Akhir sesuai saran dan arahan dari para penguji
+yang dibuktikan dengan penandatanganan pada halaman pengesahan Tugas
+Akhir.
+10
+1.14. Perbaikan Laporan Tugas Akhir Setelah Ujian Tugas Akhir
+Adapun proses perbaikan laporan Tugas Akhir dari hasil koreksi Tim
+Penguji mengikuti prosedur sebagai berikut:
+1) Mahasiswa melakukan perbaikan laporan Tugas Akhir sesuai dengan hasil
+koreksi dari tim penguji ujian Tugas Akhir.
+2) Dosen tim penguji Tugas Akhir akan memeriksa dan menilai hasil perbaikan
+yang telah dilakukan oleh mahasiswa.
+3) Dosen tim penguji menyatakan revisi laporan Tugas Akhir sudah selesai dan
+layak, maka tim penguji Tugas Akhir menandatangi lembar pengesahan
+Tugas Akhir.
+4) Mahasiswa bisa mengumpulkan laporan Tugas Akhir ke Biro Akademik.
+1.15. Pengumpulan Tugas Akhir
+Mekanisme pengumpulan Tugas Akhir mengikuti prosedur sebagai berikut:
+1) Mahasiswa harus meminta seluruh tanda tangan yang ada di lembar
+pengesahan laporan Tugas Akhir.
+2) Laporan Tugas Akhir dikumpulkan sebanyak 3 eksemplar.
+3) Peserta harus menyerahkan softcopy dalam format *.docx, *.pdf dan software
+aplikasi serta aplikasi pendukung ke dalam Google Drive AMIK Polibisnis
+4) Mengumpulkan alat hasil Tugas Akhir ke Kaprodi.
+1.16. Jenis-Jenis Penelitian
+Jenis-jenis penelitian yang dapat dilakukan oleh mahasiswa adalah sebagai
+berikut:
+1) Jenis penelitian berdasarkan tujuan, yaitu: Penelitian Dasar (Basic Research)
+dan Penelitian Terapan (Applied Research).
+2) Jenis penelitian berdasarkan metode, yaitu: Penelitian Deskriptif, Penelitian
+Sejarah, Penelitian Survei, Penelitian Ex-postfacto, Penelitian Eksperimen,
+Penelitian Quasi-eksperimen, Penelitian Evaluasi dan Penelitian Tindakan.
+3) Jenis Penelitian berdasarkan paradigm penelitian, yaitu:
+a.
+Penelitian Kuantitatif, memiliki cirri-ciri sebagai berikut:
+i.
+Berdasarkan paradigma positivistic/kuantitatif
+11
+ii.
+Memiliki cakupan luas/populasi besar
+iii. Data berupa angka-angka dan menggunakan analisis statistik
+iv. Kesimpulan bersifat generalisasi/inferensial
+v. Hasil penelitian bersifat umum.
+b. Penelitian Kualitatif, memiliki ciri-ciri sebagai berikut:
+i.
+Berdasarkan paradigma fenomenalogis/kualitatif
+ii.
+Peneliti merupakan bagian dari instrument penelitian
+iii. Grounded theory sebagai dasar penelitian.
+iv. Informan sebagai sumber data
+v. Fokus penelitian yang mendalam dan terinci.
+vi. Hasil penelitian diverifikasi dengan informan.
+12
+1.17. Alur Pengajuan Judul Tugas Akhir
+Gambar 1. 1. Alur Pengajuan Judul
+13
+1.18. Alur Pelaksanaan Proses Bimbingan
+Gambar 1. 2. Alur Pelaksanaan Proses Bimbingan
+14
+1.19. Alur Pelaksanaan Sidang Meja Hijau
+Gambar 1. 3. Alur Pelaksanaan Sidang Meja Hijau
+15
+BAB II
+FORMAT PENULISAN PROPOSAL TUGAS AKHIR
+Penulisan Proposal Tugas akhir harus mengikuti bentuk tertentu. Bentuk
+Proposal Tugas akhir tersebut dapat beragam dan mempunyai beberapa perbedaan
+satu dengan yang lainnya. Namun pada dasarnya bentuk Proposal Tugas akhir
+terdiri atas 3 bagian, yaitu :
+2.1. Bagian Depan
+2.1.1 Cover / Halaman Sampul Depan
+Halaman kulit luar menggunakan kertas berwarna yang disesuaikan dengan warna
+program studi masing-masing.
+2.1.2 Halaman Judul (Sampul Dalam)
+Halaman judul merupakan halaman pertama yang diperhitungkan dengan
+menggunakan nomor awal “i”, namun penomoran tersebut tidak dicantumkan
+pada halaman judul tersebut. Halaman judul berisikan tulisan sama dengan yang
+tercantum pada halaman kulit luar (sampul).
+2.1.3 Kata Pengantar
+Pada umumnya kata pengantar ini merupakan ucapan terima kasih kepada pihak
+yang telah berjasa dan membantu dalam penyusunan Tugas akhir, serta bisa
+ditambahkan dengan rasa ungkapan keterbatasan sebagai manusia dalam
+menganalisis suatu masalah. Halaman ini disarankan agar tidak melebihi satu
+halaman.
+2.1.4 Abstrak/ Abstract
+Abstrak adalah ringkasan dari seluruh isi laporan yang diungkapkan secara padat,
+pada umumnya terdiri dari satu alinea dan panjangnya tidak lebih dari 1 halaman.
+Ditulis 1 spasi, singkat, lengkap, dan jelas. Abstrak berisi antara lain: pada kalimat
+16
+pertama, dimulai dengan nama lengkap penulis, judul tulisan, program yang
+bersangkutan. Kalimat kedua dan berikutnya merupakan ulasan singkat tentang
+latar belakang masalah, tujuan, metodologi penelitian serta hasil–hasil utama dan
+implikasinya. Abstrak ini dirumuskan dalam bahasa Indonesia maupun bahasa
+Inggris, dengan jumlah kata minimal 120 dan maksimal 250 kata.Abstrak harus
+dilengkapi dengan kata kunci yang berkaitan dengan objek penelitian, dengan
+maksimal kata kunci 5 kata yang dipisahkan dengan tanda titik koma (;) dan
+ditulis dengan huruf kecil, serta diurutkan sesuai abjad kecuali singkatan
+dituliskan diurutan depan.
+2.1.5 Daftar Isi
+Halaman ini merupakan secara garis besar kerangka Tugas akhir, serta
+memberikan petunjuk seluruh isi yang terdapat dalam Tugas akhir tersebut.
+2.1.6 Daftar Tabel
+Halaman ini memuat judul tabel yang digunakan dalam penyusunan Tugas akhir
+secara berurutan sesuai dengan urutan nomor. Penulisannya dibuat dalam 1 spasi.
+2.1.7 Daftar Gambar
+Seperti pada halaman daftar tabel, halaman daftar gambar memuat judul gambar
+(seperti grafik, bagan, diagram dan peta) yang digunakan dalam penyusunan
+Tugas Akhir secara berurutan sesuai dengan urutan nomornya. Penulisannya
+dibuat dalam 1 spasi..
+2.1.8 Daftar Lampiran (jika ada)
+Seperti halnya dengan halaman daftar tabel dan daftar gambar, daftar lampiran
+disusun bila Tugas akhir tersebut dilengkapi dengan lampiran – lampiran yang
+merupakan kelengkapan dan penjelasan.
+2.2. Bagian Isi (Teks)
+17
+Bagian isi mempunyai bab-bab yang tergantung pada suatu pengorganisasian
+tulisan yang logis serta sifat materinya. Secara umum, Bagian Isi terdiri atas :
+1. BAB I PENDAHULUAN
+Bab ini berisikan sub - sub :
+1.1. Latar Belakang Masalah
+Dimulai dari hal-hal yang bersifat umum menuju hal yang
+berhubungan dengan topik Tugas akhir yang dibahas. Tuliskan alasan
+apa yang menjadi latar belakang topik Tugas akhir. Pada subbab ini
+berisi
+keterangan mengenai Alasan pemilihan permasalahan,
+mengapa tertarik untuk mengambil topik ini. Tuliskan fakta yang
+diambil dari data dari lembaga dan sumber resmi, jurnal dan lainnya.
+1.2. Identifikasi Masalah
+Peneliti menguraikan berbagai masalah yang mengakibatkan
+terjadinya kesenjangan yang ada. Masalah yang identifikasi
+dinyatakan dalam bentuk pernyataan bukan pertanyaan.
+1.3. Batasan Masalah
+Ruang lingkup adalah batasan masalah yang dibahas dan
+penyelesaian yang dilakukan.
+1.4. Rumusan Masalah
+Rumusan masalah yang akan dicari pemecahannya melalui penelitian
+hendaknya dirumuskan dalam bentuk kalimat tanya yang jelas,
+spesifik, dan memungkinkan dijawab melalui data empiris.
+1.5. Tujuan Penelitian
+Tujuan pada dasarnya berisi harapan yang ingin dicapai oleh penulis.
+Tujuan dinyatakan dalam bentuk pernyataan. Tujuan harus sesuai
+dengan permasalahan. Dapat berupa uraian rinci yang ingin dicapai
+dari setiap permasalahan.
+18
+1.6. Manfaat Penelitian
+Manfaat adalah kegunaan dari hasil penelitian yang ditinjau dari
+pengembangan ilmu secara teoritis maupun praktis bagi kepentingan
+lembaga pendidikan (AMIK Polibisnis), pelaksana proyek,
+perusahaan, masyarakat, dan lainnya.
+1.7. Sistematika Penulisan
+Uraian singkat isi Tugas Akhir untuk tiap-tiap bab.
+2. BAB II TINJAUAN PUSTAKA
+Berisikan semua penjelasan tentang teori, dapat berupa definisi-definisi
+atau model yang berkaitan dengan tema atau masalah yang diteliti,
+dituliskan juga tools/software yang digunakan untuk pembuatan aplikasi.
+Cari jurnal dan hasil penelitian yang sudah dipublikasikan untuk dijadikan
+referensi minimal 5 jurnal dan 5 buku yang terbit max 5 tahun dari
+sekarang. Serta penjelasan mengenai latar belakang perusahaan, visi misi
+perusahaan dan tugas, wewenang dan tanggung jawab jabatan
+diperusahaan serta hipotesis.
+3. BAB III METODOLOGI PENELITIAN
+Metodologi adalah cara yang digunakan untuk mencapai tujuan yang
+dirumuskan dalam tugas akhir. Metodologi menjelaskan berbagai metode
+yang digunakan antara lain : analisis data dan masalah, jenis dan metode
+pengumpulan data, rancangan/desain penelitian, implementasi dan
+penyimpulan hasil penelitian dan lainnya yang berhubungan dengan
+penelitian.
+2.3. Bagian Akhir
+1. Daftar Pustaka
+Tinjauan kepustakaan, tinjauan teoritis, atau landasan teori, tujuannya
+adalah menguraikan teori-teori keilmuan, prinsip, rumus, undang-undang,
+19
+peraturan, atau hukum yang digunakan dalam penulisan laporan, yang
+sesuai permasalahan yang diajukan. Tulis sesuai permasalahan/topik
+bahasan. Tidak perlu mengutip semuanya. Ditulis sesuai urutan
+pembatasan permasalahan. (Lihat contoh petunjuk penulisanrujukan
+tugas akhir)
+2. Lampiran
+Lampiran digunakan bila terdapt informasi yang diperlukan, baik bersifat
+melengkapi maupun menjelaskan tetapi tidak perlu dimasukkan dalam
+bagian isi Tugas akhir, seperti daftar pertanyaan, formulir, peraturan dan
+sebagainya.
+20
+BAB III
+FORMAT PENULISAN LAPORAN TUGAS AKHIR
+3.1. Struktur Penulisan Tugas Akhir
+Pada bagian ini akan dijelaskan struktur dari Penulisan Tugas Akhir sebagai
+berikut :
+3.1.1. Bagian Depan (Awal)
+Bagian awal tugas akhir terdiri dari :
+1) Halaman Sampul ( Cover )
+2) Halaman Judul
+3) Halaman Pernyataan Keaslian
+4) Halaman Persetujuan
+5) Halaman Pengesahan
+6) Kata Pengantar
+7) Abstrak/Abstract
+8) Daftar Isi
+9) Daftar Tabel
+10) Daftar Gambar
+11) Daftar Lampiran
+Penjelasan :
+1) Halaman Cover / Sampul Depan
+Halaman kulit luar menggunakan kertas berwarna yang disesuaikan
+dengan warna Program Studi masing-masing. Bahan kulit luar dari Tugas
+Akhir adalah bahan karton tebal yang tulisannya di cetak dengan warna
+kuning emas.
+2) Halaman Judul ( Sampul Dalam)
+Halaman judul merupakan halaman pertama yang diperhitungkan dengan
+menggunakan nomor awal “i”, namun penomoran tersebut tidak
+21
+dicantumkan pada halaman judul tersebut. Halaman judul berisikan tulisan
+sama dengan yang tercantum pada halaman kulit luar (sampul). Lihat
+lampiran.
+3) Halaman Persetujuan
+Halaman persetujuan ini berisikan nama, nomor induk mahasiswa, dan
+judul Tugas Akhir mahasiswa serta pernyataan bahwa Tugas Akhir telah
+diperiksa, dinyatakan selesai, dan dapat diajukan pada sidang
+pertanggungjawaban Tugas Akhir. Juga mencantumkan tempat, tanggal,
+bulan, dan tahun. Halaman ini ditandatangani dosen pembimbing
+penulisan Tugas Akhir dan Kepala Program Studi.
+4) Halaman Pengesahan
+Halaman pengesahan ini berisikan nama, nomor induk mahasiswa, dan
+judul Tugas Akhir mahasiswa serta pernyataan bahwa ujian skripsi telah
+dilaksanakan. Juga mencantumkan tempat, tanggal, bulan, dan tahun
+pengajuan. Halaman ini ditandatangani Ketua Penguji, Tim Penguji dan
+AMIK Polibisnis.
+5) Halaman Pernyataan Keaslian/Orisinalitas
+Halaman ini berisi pernyataan bahwa laporan Tugas Akhir berdasarkan
+hasil penelitian, pemikiran dan pemaparan asli dari penulis sendiri, bukan
+merupakan plagiat. Lihat lampiran.
+6) Halaman Motto/ Persembahan (bila diperlukan)
+Bila penulis beranggapan bahwa dalam membuat Skripsi diperlukan suatu
+motivasi berupa pandangan hidup yang berkaitan dengan penulisan serta
+rasa pengabdiannya, maka dapat disusun motto dan atau persembahan
+pada halaman khusus.
+22
+7) Halaman Riwayat Hidup
+Halaman riwayat hidup ini berisikan nama lengkap, tempat dan tanggal
+lahir, nama kedua orang tuanya, riwayat pendidikan formalnya sejak awal
+hingga memasuki jenjang kuliah yang bersangkutan, pekerjaan serta daftar
+Skripsi yang pernah ditulis penulis (bila ada). Biasanya riwayat hidup ini
+tidak melebih satu halaman.
+8) Kata Pengantar
+Pada umumnya kata pengantar ini merupakan ucapan terima kasih kepada
+pihak yang telah berjasa dan membantu dalam penyusunan Tugas Akhir,
+serta bisa ditambahkan dengan rasa ungkapan keterbatasan sebagai
+manusia dalammenganalisis suatu masalah. Halaman ini disarankan agar
+tidak melebihi satu halaman.
+9) Abstrak / Abstract
+Abstrak adalah ringkasan dari seluruh isi laporan yang diungkapkan secara
+padat, pada umumnya terdiri dari satu alinea dan panjangnya tidak lebih
+dari 1 halaman. Ditulis 1 spasi, singkat, lengkap, dan jelas. Abstrak berisi
+antara lain: pada kalimat pertama, dimulai dengan nama lengkap penulis,
+judul tulisan, program yang bersangkutan. Kalimat kedua dan berikutnya
+merupakan ulasan singkat tentang latar belakang masalah, tujuan,
+metodologi penelitian serta hasil–hasil utama dan implikasinya. Abstrak
+ini dirumuskan dalam bahasa Indonesia maupun bahasa Inggris, dengan
+jumlah kata minimal 120 dan maksimal 250 kata. Abstrak harus dilengkapi
+dengan kata kunci yang berkaitan dengan objek penelitian, dengan
+maksimal kata kunci 5 kata yang dipisahkan dengan tanda titik koma (;)
+dan ditulis dengan huruf kecil, serta diurutkan sesuai abjad kecuali
+singkatan dituliskan diurutan depan.
+23
+10) Daftar Isi
+Halaman ini merupakan secara garis besar kerangka Tugas Akhir, serta
+memberikan petunjuk seluruh isi yang terdapat dalam Tugas Akhir
+tersebut. Penulisannya dibuat dalam 1 spasi.
+11) Daftar Tabel
+Halaman ini memuat judul tabel yang digunakan dalam penyusunan
+Skripsi secara berurutan sesuai dengan urutan nomor. Penulisannya
+dibuat dalam 1 spasi
+12) Daftar Gambar
+Seperti pada halaman daftar tabel, halaman daftar gambar memuat judul
+gambar (seperti grafik, bagan, diagram dan peta) yang digunakan dalam
+penyusunan Tugas Akhir secara berurutan sesuai dengan urutan
+nomornya. Penulisannya dibuat dalam 1 spasi.
+13) Daftar Lampiran (bila ada)
+Seperti halnya dengan halaman daftar tabel dan daftar gambar, daftar
+lampiran disusun bila Tugas Akhir tersebut dilengkapi dengan
+lampiran–lampiran yang merupakan kelengkapan dan penjelasan.
+Penulisannya dibuat dalam 1 spasi.
+3.1.2. Bagian Isi (Teks)
+Bagian isi mempunyai bab-bab yang tergantung pada suatu pengorganisasian
+tulisan yang logis serta sifat materinya. Secara umum, Bagian isi terdiri dari :
+1. BAB I. PENDAHULUAN
+Bab ini bersisikan sub-sub :
+1.1.
+Latar Belakang Masalah
+Dimulai dari hal-hal yang bersifat umum menuju hal yang berhubungan
+dengan topik Tugas Akhir yang dibahas. Tuliskan alasan apa yang
+melatarbelakangi topik Tugas Akhir. Pada subbab ini berisi keterangan
+24
+mengenai: Alasan pemilihan permasalahan, mengapa tertarik untuk
+mengambil topik ini.
+1.2.
+1.3.
+1.4.
+1.5.
+1.6.
+1.7.
+Identifikasi Masalah
+Peneliti menguraikan berbagai masalah yang mengakibatkan terjadinya
+kesenjangan yang ada. Masalah yang identifikasi dinyatakan dalam
+bentuk pernyataan bukan pertanyaan.
+Batasan Masalah
+Ruang lingkup adalah batasan masalah yang dibahas dan penyelesaian
+yang dilakukan.
+Rumusan Masalah
+Rumusan masalah yang akan dicari pemecahannya melalui penelitian
+hendaknya dirumuskan dalam bentuk kalimat tanya yang jelas, spesifik,
+dan memungkinkan dijawab melalui data empiris.
+Tujuan Penelitian
+Tujuan pada dasarnya berisi harapan yang ingin dicapai oleh penulis.
+Tujuan dinyatakan dalam bentuk pernyataan. Tujuan harus sesuai
+dengan permasalahan. Dapat berupa uraian rinci yang ingin dicapai dari
+setiap permasalahan.
+Manfaat Penelitian
+Manfaat adalah kegunaan dari hasil penelitian yang ditinjau dari
+pengembangan ilmu secara teoritis maupun praktis bagi kepentingan
+lembaga pendidikan (AMIK Polibisnis), pelaksana proyek, perusahaan,
+masyarakat, dan lainnya.
+Sistematika Penulisan
+Uraian singkat isi Tugas Akhir untuk tiap-tiap bab.
+25
+2. BAB II. TINJAUAN PUSTAKA
+Berisikan semua penjelasan tentang teori, dapat berupa definisi-definisi
+atau model yang berkaitan dengan tema atau masalah yang diteliti,
+dituliskan juga tools/software yang digunakan untuk pembuatan aplikasi.
+Cari jurnal dan hasil penelitian yang sudah dipublikasikan untuk dijadikan
+referensi minimal 5 jurnal dan 5 buku yang terbit max 5 tahun dari
+sekarang. Selain itu berisikan kerangka penelitian, tinjauan umum instansi
+dan hipotesis dari penelitian tersebut.
+3. BAB III. METODOLOGI PENELITIAN
+Metodologi adalah cara yang digunakan untuk mencapai tujuan yang
+dirumuskan dalam Tugas Akhir. Metodologi menjelaskan berbagai metode
+yang digunakan antara lain: analisis data dan masalah, jenis dan metode
+pengumpulan data, rancangan/ desain penelitian, implementasi dan
+penyimpulan hasil penelitian dan lainnya yang berhubungan dengan
+penelitian.
+4. BAB IV. ANALISA DAN PERANCANGAN
+Pada bab ini Analisa dari masalah yang terkait dengan Tugas Akhir dan
+rancangan dari perangkat keras, diagram blok sistem, modul sistem, cara
+kerja serta rancang bangunnya berupa Scematik.
+5. BAB V. IMPLEMENTASI DAN PENGUJIAN
+Spesifikasi sistem, rencana implementasi serta hasil yang akan diharapkan.
+6. BAB VI. KESIMPULAN DAN SARAN
+6.1. Kesimpulan
+Kesimpulan mengemukakan secara singkat hasil penting yang diperoleh
+dan menginterpretasikan sesuai dengan masalah dan tujuan penelitian.
+Dengan demikian, tergambarlah secara jelas hubungan dengan
+pembahasan terdahulu. Kesimpulan merupakan hasil generalisasi dan
+jawaban yang diperoleh berdasarkan hasil analisis data untuk pengujian
+26
+hipotesis dan analisis data untuk menarik kesimpulan. Bisanya
+kesimpulan dinyatakan secara garis besar, yang diperoleh dari hasil
+analisis dan pembahasan, serta uraian yang lebih rinci dari kesimpulan
+tersebut berada pada bab hasil pembahasan. Dengan demikian
+kesimpulan merupakan jawaban yang diperoleh untuk pemecahan
+masalah penelitian, dan dapat mengukur sejauh mana tujuan penelitian
+dapat tercapai.
+6.2. Saran
+Saran merupakan sumbangan pemikiran berupa rekomendasi yang
+diambil dari hasil analisis dan pembahasan serta hasil kesimpulan. Saran
+dapat berisikan juga sumbangan pemikiran untuk mengembangkan
+penulisan lebih lanjut saran dapat ditambahkan atau diganti dengan yang
+lebih kongkrit dan operasional yaitu implikasi yang merupakan
+konsekuensi dan kontribusi tidak langsung atas keterlibatannya pada
+lingkup yang terbatas.
+3.1.3. Bagian Akhir
+1. Daftar Pusata
+Tinjauan kepustakaan, tinjauan teoritis, atau landasan teori, tujuannya
+adalah menguraikan teori-teori keilmuan, prinsip, rumus, undang-undang,
+peraturan, atau hukum yang digunakan dalam penulisan laporan, yang
+sesuai permasalahan yang diajukan. Tulis sesuai permasalahan/topik
+bahasan. Tidak perlu mengutip semuanya. Ditulis sesuai urutan
+pembatasan permasalahan. (Lihat contoh petunjuk penulisan rujukan
+Tugas Akhir)
+2. Lampiran
+Lampiran digunakan bila terdapat informasi yang diperlukan, baik bersifat
+melengkapi maupun menjelaskan tetapi tidak perlu dimasukkan dalam
+bagian isi Tugas Akhir, seperti daftar pertanyaan, formulir, peraturan dan
+sebagainya
+27
+3.2. Bahan dan Ukuran Kertas
+Naskah diketik pada kertas yang mampu memenuhi persyaratan baku :
+1. Kertas HVS A4 (yang sejenis) 70 gr/m2, berwarna putih hanya satu muka
+yang boleh ditulis tiap lembarnya (tidak bolak balik) untuk proposal dan
+proses bimbingan.
+2. Kertas HVS A4 (yang sejenis) 80 gr/m2, berwarna putih hanya satu muka
+yang boleh ditulis tiap lembarnya (tidak bolak balik) untuk pencetakan
+laporan akhir Skripsi (Jika skripsi sudah di ACC sidang).
+3. Ukuran kertas : 21 x 29,7 cm.
+4. Naskah dibuat minimal rangkap 3 (tiga) masing-masing menggunakan
+kertas yang sama.
+5. Pengecualian untuk menggunakan kertas yang baku, dilakukan bila
+diperlukan jenis kertas khusus untuk gambar, seperti grafik dan diagram
+dan format tertentu.
+3.3. Aturan Pengetikan Laporan Tugas Akhir
+Pengetikan naskah harus memenuhi syarat sebagai berikut :
+1. Jenis Huruf
+Jenis huruf yang digunakan Times New Roman dengan ukuran 12 dengan
+gaya penulisan (style) normal, untuk penulisan huruf miring (italic) hanya
+untuk kata asing (bahasa Inggris, Mandarin dan lainnya)
+2. Jarak Baris (spasi pengetikan)
+Batang tubuh laporan Tugas Akhir ditulis dengan Jarak antar baris adalah
+2 (dua) spasi, kecuali untuk kutipan langsung panjang (melebihi 3 baris
+ketikan), judul gambar dan judul tabel serta daftar pustaka yang lebih dari
+1 baris diketik dengan jarak 1 spasi. Sedangkan jarak antar pustaka adalah
+2 (dua) spasi, namun jarak antara baris pertama dengan baris kedua dalam
+satu point 1 (satu) spasi.
+3. Batas Halaman (margin) Cover atau Halaman Judul
+Cover diketik rata tengah (center) dengan batas margin pengetikan naskah
+28
+ditentukan sebagai berikut:
+a. Margin atas
+b. Margin kiri
+c. Margin bawah
+d. Margin kanan
+: 3 cm
+: 4 cm
+: 3 cm
+: 3 cm
+4. Batas Halaman (margin) Isi Tugas Akhir
+Naskah diketik rata kiri dan kanan (Justify) dengan batas margin
+pengetikan naskah ditentukan sebagai berikut :
+a. Margin atas
+: 3 cm
+b. Margin kiri
+c. Margin bawah
+d. Margin kanan
+5. Indensi (jarak)
+: 4 cm
+: 3 cm
+: 3 cm
+Indensi (ruang ketik yang kosong hingga ketikan huruf pertama) bagi
+pengetikan tugas akhir adalah lima spasi (1 tab) yang berarti bahwa huruf
+pertama dimulai pada ketikkan yang ke enam. Ini berlaku pada tiap
+alinea/paragraf baru.
+6. Bilangan dan Satuan
+Judul bab harus ditulis dengan angka, namun bila bilangan tersebut berada
+pada awal kalimat harus dieja seperti : Lima orang responden. Satuan
+diungkapkan dengan singkatan yang resmi berlaku tanpa diiringi titik
+belakangnya misalnya : m, gr, kg
+7. Judul Bab
+Judul Bab harus ditulis dengan huruf besar dan berada simetris ditengah,
+tanpa tanda baca titik.
+8. Sub Bab
+Spasi atau jarak antara Judul bab dengan isi bab atau subbab adalah 4 spasi
+29
+sedangkan Spasi atau jarak dari subbab ke subbab yang lain adalah 3 spasi.
+9. Angka
+Penulisan angka dalam Tugas Akhir menggunakan pembulatan dua angka
+di belakang koma atau disesuaikan dengan kebutuhan.
+10. Penulisan Kelengkapan Tugas Akhir
+Judul kelengkapan Tugas Akhir seperti Halaman Persetujuan, Halaman
+Pengesahan, Halaman Pernyataan Keaslian, Lembar Persembahan,
+Abstrak, Kata Pengantar Daftar Isi, Daftar Tabel, Daftar Gambar, Daftar
+Pustaka ditulis dengan menggunakan huruf capital dan tebal (bold).
+11. Jumlah Halaman
+Laporan dibuat dengan jumlah minimal 80 halaman.
+3.4. Aturan Penomoran
+Untuk keseragaman dalam penomoran ditentukan pedoman yang baku sebagai
+berikut :
+1. Nomor Halaman
+a. Bagian Awal, Tugas Akhir dimulai dari halaman judul, halaman
+persetujuan, halaman pengesahan, halaman ringkasan (abstrak) sampai
+dengan halaman daftar isi, diberi nomor halaman dengan angka
+romawi kecil, seperti : i, ii, iii, iv dan seterusnya yang diketik tepat di
+tengah halaman bagian bawah dengan jarak 2 spasi dari batas ruang
+ketikan paling bawah. Khusus halaman judul, nomor halaman tidak
+perlu dicantumkan namun tetap diperhitungkan.
+b. Bagian Teks dan Bagian Akhir, dimulai dari Bab I Pendahuluan
+sampai dengan terakhir dari lampiran, diberi nomor halaman dengan
+angka seperti : 1, 2, 3, 4 dan seterusnya, yang diketik pada tepi
+sebelah kanan atas dengan jarak 2 spasi di atas baris pertama lurus
+dengan batas tepi kanan. Khusus untuk setiap halaman awal bab,
+nomor diletakkan di tengah halaman bagian bawah.
+30
+
+31
+
+2. Nomor Bab dan Bagiannya Pada Daftar Isi
+Format dasar untuk penulisan nomor pada bab dan bagiannya :
+BAB I
+PENDAHULUAN
+1.1 .....................................................................................................................
+1.2 .....................................................................................................................
+1.3 .....................................................................................................................
+      1.3.1 ............................................................................................................
+1.4 .....................................................................................................................
+
+BAB II
+TINJAUAN PUSTAKA
+2.1 .....................................................................................................................
+2.2 .....................................................................................................................
+      2.2.1 ............................................................................................................
+         2.2.1.1 ......................................................................................................
+         2.2.1.2 ......................................................................................................
+2.3 .....................................................................................................................
+Begitu seterusnya sampai bab terakhir.
+
+3.5. Aturan Penulisan Tabel
+Dalam penulisan :
+1. Tabel dengan nomor tabel (diurut dengan penomoran angka).
+2. Tulisan tabel ditulis dengan huruf kapital diawal ditengah tabel (center).
+3. Disebelahnya, Judul tabel ditulis tebal (Bold) dengan huruf besar di awal
+(kecuali kata depan dan kata penghubung), ditempatkan pada center text.
+Jika judul lebih dari satu baris, maka jarak antar baris dibuat 1 spasi.
+4. Teks di dalam tabel dibuat 1 spasi dengan font 11pt (point).
+5. Penomoran Tabel berdasarkan bab, contoh Tabel 1.1, Tabel 2.1, dst.
+6. Jarak tabel dengan teks berikutnya adalah 2 spasi.
+7. Sumber tabel atau sumber data terletak 1 spasi di bawah tabel dengan
+ukuran huruf 10 pt (point) dan jarak antar baris 1 spasi.
+8. Penulisan Sumber tabel menggunakan mendeley dengan style IEEE, dan
+ditempatkan disisi kiri (Align Text Left).
+Tabel 3. 1 Data Alternatif dan Kriteria
+No
+Nama
+Kriteria 1
+Kriteria 2
+1 Sugianto
+Kriteria 3
+2
+3
+Kriteria 4
+2 Alfiansyah
+2
+2
+3
+2
+3 Yudi Gunadi
+3
+3
+2
+4
+4 Miska Ardi
+1
+4
+3
+4
+Sumber : [1]
+3.6. Aturan Penulisan Gambar/ Bagan
+4
+4
+1. Jarak antara teks sebelum gambar/bagan dengan gambar/bagan adalah 2
+spasi.
+2. Dua spasi di bawahnya, simetris di tengah baris ditulis “Gambar n. judul
+gambar/bagan“ (n adalah nomor gambar yang diurut mengikuti
+penomoran angka).
+3. Jarak “Gambar n. judul gambar/bagan” dengan teks berikutnya adalah
+tiga spasi.
+4. Penomoran Gambar berdasarkan Bab, contoh : Gambar 1.1, Gambar 2.1,
+Gambar 2.2, Gambar 2.3, dst.
+5. Judul Gambar ditulis dengan huruf kapital pada setiap awal kata kecuali
+kata depan dan kata penghubung. Judul ditulis dari tengah (center text).
+6. Jenis font Times New Roman, 12, dengan style bold (Tebal)
+7. Tuliskan Sumber gambar terletak dibawah judul gambar dengan ukuran
+teks 10 dan style italic, dimana menggunakan mendeley dengan style
+IEEE, dan penulisannya ditempatkan di tengah (center text).
+Contoh :
+32
+Gambar 3. 1 Siklus Hidup Pengembangan Sistem
+Sumber : [2]
+3.7. Aturan Penulisan Huruf Miring
+Penggunaan huruf miring dalam bagian isi Tugas Akhir mengikuti aturan yang
+ditetapkan dalam Ejaan Yang Disempurnakan (EYD). Penggunaan huruf miring
+dalam penulisan daftar pustaka, mengikuti aturan tersendiri seperti yang
+dicontohkan dalam bagian daftar pustaka.
+3.8. Referensi/ Aturan Penulisan Sumber Rujukan
+Aturan penulisan pustaka atau sumber rujukan menggunakan aplikasi Mandeley
+dengan sistem Institute of Electrical Engineers (IEEE). Standar penulisan
+kutipan pada IEEE dapat dijelaskan dengan singkat sebagai berikut :
+1. Apabila sumber telah dikutip sebelumnya, nomor yang digunakan sama
+dengan nomor yang telah digunakan sebelumnya dan bersesuaian dengan
+nomor daftar pustaka.
+2. Setiap nomor pada kutipan harus diberi tanda kurung kotak [..] sejajar
+dengan text, sebelum tanda kutip, dan spasi sebelum penggunaan tanda
+kurung kotak.
+3. Tidak perlu mencantumkan baik pengarang atau tanggal dari referensi
+kecuali relevan dengan text yang digunakan.
+33
+a. Penulisan Pustaka dalam Tubuh Tulisan / Kutipan Langsung
+Referensi dengan IEEE style menggunakan angka numerik yang
+diletakkan dalam kotak persegi atas rujukan yang diambil dan
+menaruhnya pada akhir kalimat tanpa nama pengarang dan tahun
+penerbitan. Sistem penomoran harus berurut mulai dari [1], [2] dan
+seterusnya, selain itu juga harus diurutkan sesuai dengan referensi
+yang diambil sebagai rujukan dalam materi karya ilmiah.
+Contoh :
+.................................. yang melakukan penelitian evaluasi kinerja
+mengajardosen dengan menggunakan metode   AHP dan SAW [5]
+untuk dijadikan  rekomendasi pemilihan dosen terbaik [6].....…
+Contoh lebih dari 1 referensi:
+...... Selain kedua metode tersebut, banyak metode sistem  pendukung
+keputusan lainnya yang dapat digunakan, seperti WASPAS [7],
+TOPSIS [8], [9], MOORA [10], ELECTRE [7], PSI,[11] dan VIKOR
+[12], [13]....…
+b. Penulisan Pustaka dalam Daftar Pustaka
+Bagian akhir sebuah Tugas Akhir dan non Tugas Akhir terdapat daftar
+pustaka yang dibuat berdasarkan susunan sistem pengacuan pustaka
+tertentu. Daftar pustaka pada sistem referensi dususun berdasarkan urutan
+nomor pada tubuh tulisan.
+Hanya pustaka yang diacu di dalam tubuh tulisan saja yang dapat dimuat
+dalam daftar pustaka dan dengan demikian sumber acuan yang ada dalam
+daftar pustaka harus ada di dalam tubuh tulisan. Kepustakaan harus
+dinyatakan dengan lengkap agar memudahkan pembaca menelusur
+kembali. Informasi tentang kepustakaan ini sebaiknya dicocokkan kembali
+dengan pustaka aslinya. Penulisan kepustakaan yang salah atau tidak
+lengkap tidak akan banyak gunanya dan secara tidak langsung akan
+menunjukkan mutu pengarangnya.
+34
+Apapun sistem pengacuan pustaka yang digunakan, nama pengarang yang
+dituliskan merupakan nama keluarga atau nama akhir pengarang yang
+diikuti inisial nama pertama dan nama tengah diikuti tanda titik. Bila dua
+atau lebih pustaka memiliki susunan nama keluarga pengarang yang persis
+sama maka urutannya didasarkan pada tahun penerbitan. Model atau
+format penulisan daftar pustaka harus konsisten. Contoh penulisan daftar
+pustaka sebagai berikut :
+1) Sumber dari Jurnal
+Tata penulisan kutipan jurnal sama dengan buku tapi yang berbeda
+adalah tata penulisan dalam daftar pustaka daftar pustaka. Aturan
+penulisan daftar pustaka untuk jurnal adalah sebagai berikut :
+a) Setiap kata dalam kata judul artikel ditulis dalam huruf capital
+kecuali kata sambung atau akronim
+b) Setiap kata yang sangat penting dalam judul harus dalam kapital.
+c) Huruf v dalam volume jurnal tidak diketik dalam huruf kapital.
+d) Untuk menuliskan rentang halaman digunakan pp. hal1 – hal2.
+e) Untuk mengacu hanya satu halaman saja gunakan aturan p. hal.
+Contoh:
+Standard format :
+[#] A. A. Author of article. “Title of article,” TITLE OF JOURNAL,
+2 Spasi
+vol. #, no. #, pp. page number/s, Month year.
+Pengarang 1 orang :
+[1]
+H.
+Agusvianto,
+“MANAJEMEN
+INFORMATIKA
+INVENTORI GUDANG UNTUK MENGONTROL
+PERSEDIAAN BARANG,” Journal Infrmation Engineering
+and Educational Technology, vol. 01, no. 012017. pp. 40–46,
+2017.
+[2]
+A. Sani, “PENERAPAN METODE K-MEANS CLUSTERING
+PADA PERUSAHAAN,” J. Ilm. Teknol. Inf., no. 353, pp. 1–7,
+2018.
+Pengarang 2 orang :
+[3]
+E. Muningsih and S. Kiswati, “PENERAPAN METODE K
+MEANS UNTUK CLUSTERING PRODUK ONLINE SHOP
+DALAM PENENTUAN STOK BARANG,” J. Bianglala
+35
+Inform., vol. 3, no. 1, pp. 10–17, 2015
+[4]
+A. Rohman and M. Rochcham, “KOMPARASI METODE
+KLASIFIKASI DATA MINING UNTUK PREDIKSI
+KELULUSAN MAHASISWA,” Neo Tek., vol. 5, no. 1, pp.
+23–29, 2019, doi: 10.37760/neoteknika.v5i1.1379
+Pengarang 3 orang :
+[5]
+N. S. Represa, A. Fernández-Sarría, A. Porta, and J. Palomar-
+Vázquez, “DATA MINING PARADIGM IN THE STUDY OF
+AIR QUALITY,” ENVIRON. PROCESS., vol. 7, no. 1, 2020,
+doi: 10.1007/s40710-019-00407-5
+Pengarang lebih dari 3 orang :
+[6]
+M. Bell, et al., Universities Online: A SURVEY OF
+ONLINE EDUCATION AND SERVICES IN AUSTRALIA,
+OCCASIONAL PAPER SERIES 02-A. Canberra: Department
+of Education, Science and Training, 200
+Pengarang merupakan organisasi :
+[7]
+World Bank, Information and Communication Technologies: A
+World Bank group strategy. Washington, DC : World Bank,
+2002.
+Artikel tanpa pengarang :
+[Anonim] Epidemiology for primary health care. Int J Epidemiol,
+5:333-345.
+2) Sumber dari Buku
+Penyusunan daftar pustaka untuk buku ditulis dengan urutan: nama
+pengarang, tahun terbit, judul buku, kota tempat penerbitan, dan nama
+penerbit. Pada dasarnya keterangan untuk menulis nama pengarang
+dan tahun penerbitan sama seperti pada jurnal, sedangkan untuk
+keterangan yang lain akan dijelaskan dibawah ini:
+Judul buku ditulis dengan huruf miring; setiap kata diawali dengan
+huruf kapital, kecuali kata depan dan kata penghubung. Keterangan
+tentang edisi ditempatkan setelah judul dan ditulis misalnya “Ed ke-8”.
+Walaupun dalam buku aslinya tercantum misalnya “Eighth Edition”,
+pada penulisan daftar pustaka pasangan kata itu perlu diubah menjadi
+36
+“Ed ke-8”. Tulisan “New revised edition” yang sering dijumpai pada
+suatu bukut perlu disingkat menjadi “Ed rev”. Edisi pertama yang
+tidak diikuti edisi berikutnya tidak perlu diidentifikasi sebagai “Ed ke
+1”, tetapi bila kemudian diketahui terbit edisi baru maka buku edisi
+pertam itu perlu dinyatakan dengan “Ed ke-1”.
+Tempat penerbitan dapat dijumpai pada halaman judul dari buku yang
+diacu. Bila tercantum beberapa tempat penerbitan, nama tempat
+pertama kali ditulis digunakan untuk menyusun daftar pustaka.
+Bilamana kota tempat buku diterbitkan tidak tercantum dalam buku,
+tetapi dapat dikenali dari nama penerbitnya, maka nama kota itu
+ditulis dalam tanda kurung siku. Bila tempat penerbitan sama sekali
+tidak diketahui, maka dituliskan tempat tidak diketahui dalam tanda
+kurung siku: “[tempat tidak diketahui];
+Penerbitan
+ialah
+perusahaan
+komersial
+atau
+lembaga
+pemerintah/swasta yang melaksanakan penerbitan buku. Nama
+penerbit biasanya tercantum pada halaman judul. Seandainya sama
+sekali tidak tercantum nama penerbit atau nama yang menunjukkan
+sebagai penerbit, amak dituliskan penerbit tidak diketahui dalam tanda
+kurung siku: [penerbit tidak diketahui]. Contoh penulisan sumber
+acuan dari buku sebagai berikut :
+Format Standar :
+[#] A. A. Pengarang/editor, Judul: Subjudul (dalam italics), Edisi
+(apabila bukan yang pertama), Vol.(bila multivolume). Tempat
+publikasi: Penerbit, Tahun, no Halaman(s) (jika ada)
+Contoh
+Satu Pengarang :
+[1]
+W.-K. Chen, Linear Networks and Systems. Belmont, CA:
+Wadsworth, 1993, pp. 123-135.
+Dua Pengarang :
+[2]
+T. Jordan and P. A. Taylor, Hacktivism and Cyberwars: Rebels
+with a cause? London: Routledge, 2004.
+37
+Tiga Pengarang :
+[3]
+R. Hayes, G. Pisano, and S. Wheelwright, Operations, Strategy,
+and Technology: Pursuing the competitive edge. Hoboken, NJ :
+Wiley, 2005.
+Lebih dari 3 Pengarang :
+[4]
+M. Bell, et al., Universities Online: A survey of online
+education and services in Australia, Occasional Paper Series
+02-A. Canberra: Departemen of Education, Science and
+Training
+Buku dengan Lembaga atau Organisasi sebagai Pengarang :
+[1]
+[2]
+Departemen Pendidikan Nasional. KamusBahasa Besar
+Indonesia.Ed ke-3. Jakarta: Balai Pustaka.2012
+European Centre for The Development of  Vocantional
+Training. Vocantional Training Glossarium. Thessaloniki:
+CEDEFOP.1996
+Buku terjemahan tanpa editor :
+[3]
+Pelezar, M.J.& Chan, E.C.S. 1986. Dasar-dasar Mikrobiologi.
+Terjemahanoleh Hadioetomo, R.S.; Imas, T.; Tjitrosomo, S.S.;
+& Angka, S.L. 2000.Jakarta: UI Press.
+Buku terjemahan dengan editor :
+[4]
+Luzikov, V.N. .Mitochondrial Biogenesis andBreakdown.
+Terjemahan oleh Galkin, A.V.; Roodyn, D.B. New York;
+Colsultants Bureau. 1985
+3) Sumber dari Prosiding
+Penyusunan daftar pustaka untuk prosiding ditulis dengan urutan
+mengikuti penulisan buku, tetapi dengan menampilkan nama
+pertemuan. Nama judul ditulis dengan setiap awal katanya
+menggunakan huruf kapital, kecuali kata sambung. Nama pertemuan
+dipisahkan dari tempat pelaksanaan pertemuan dengan tanda titik dan
+spasi, sedangkan tempat dan waktu pelaksanaan dengan tanda koma
+dan spasi. Waktu pelaksanaan pertemuan dinyatakan dalam urutan
+“tanggal bulan tahun”, nama bulan disingkat hingga terisi tiga huruf
+38
+yang pertama dan tanpa  tanda titik. Contoh penulisan sumber acuan
+dari prosiding sebagai berikut :
+[1]
+Utari, Setiya and Sarah, Lia Laela, “Pengembangan Problem
+Based Instruction Untuk Meningkatkan Hasil Belajar Siswa” in
+Seminar Nasional Pendidikan IPA, FPMIPA UPI – JICA
+Bandung, 2010. pp. 56-70.
+[2]
+Istiany, A.; Surah, A.R.; & Asmaa’, M.P. Evaluasi
+Penggunaan VCD dan Leaflet tentang Vitamin D dalam
+Peningkatan Pengetahuan, Sikap, dan Perilaku Wanita
+Posmenopaus Melayu. Di dalam: Mempercepat Terwujudnya
+Universitas Riset. [Prosiding] Pertemuan Ilmiah Nasional dan
+Ekspo IPTEKS MIPA; Depok, 25- 26 Nov 2005. Depok:
+Perhimpunan Ahli Matematika dan Ilmu Pengetahuan Alam
+Indonesia. Hlm 170-170.
+4) Sumber dari Tugas Akhir, Tesis, atau Disertasi
+Urutan cara penulisan acuan yang bersumber dari Tugas Akhir, tesis,
+atau disertasi adalah nama pengarang, tahun terbit, judul [jenis
+publikasi], tempat institusi: nama institusi tempat tersedianya karya
+ilmiah tersebut. Contoh cara penulisannya sebagai berikut :
+[1]
+[2]
+[3]
+Wibisono, Y.W. Perbandingan Dua Konfigurasi N-titik:
+Analisis Pro-crutes [Tugas Akhir]. Jakarta: Fakultas Teknik,
+Universitas Negeri Jakarta. 1995
+Sumantri, B. Pembangunan Manajemen informatika Akademik
+di SMP Satu Atap [Tugas Akhir]. Perdagangan: Program Studi
+Manajemen Informatika, AMIK Polibisnis. 2016
+Randy, A.. Fungsi Biaya dalam Usaha Catering: Kasus
+Kabupaten Aceh [Tesis]. Banda Aceh: Program Pascasarjana,
+Universitas Serba Bisa. 2003
+5) Penulisan Acuan yang bersumber dari internet atau online
+Hasil penelitian, pangkalan data (database), dan perangkat lunak
+(software) untuk analisis data saat ini tersedia dalam situs web dengan
+alamat www (world wide web) tertentu. Acuan yang bersumber dari
+internet dapat berupa data resmi yang dikeluarkan oleh lembaga atau
+39
+instansi yang kredibel dan hasil penelitian dalam bentuk tulisan ilmiah
+berupa tesis, disertasi, prosiding, dan artikel ilmiah.
+Hati-hati dalam mengambil acuan dari internet karena tidak semua
+keterangan pada semua situs web dapat dipertanggungjawabkan dari
+segi ilmiah dan tidak semua situs permanen. Forum diskusi elektronik
+(chatting), situs jejaring sosial (seperti facebook, wikipedia) dan
+laman blog pribadi tidak dapat digunakan sebagai sumber acuan
+ilmiah.
+Penulisan acuan bersumber pada internet dapat dilakukan dengan
+menuliskannya seperti pada penulisan acuan dari sumber jurnal atau
+publikasi cetak seperti yang diuraikan. Acuan bersumber pada
+pangkalan data dunia dan preangkat lunak untuk analisis cukup
+dituliSIan dalam tubuh tulisan dan tidak dimunculkan dalam Daftar
+Pustaka.
+Hasil penelitian yang dipublikasikan dalam jurnal elektronik diacu
+seperti halnya mengacu dari jurnal ilmiah dengan menuliSIan situs
+webnya, demikian pula pengacuan akstrak dari suatu jurnal ilmiah dan
+seminar ilmiah. Kebanyakan abstrak dari suatu publikasi penelitian
+dapat diakses dengan cuma-cuma, sedangkan publikasi lengkapnya
+harus dilanggan. Berikut ini adalah contoh cara penulisan daftar
+pustaka yang bersumber dari internet.
+Artikel dari Publikasi Elektronik:
+Standar format :
+Penulis. (tahun, bulan tanggal). Judul (edisi) [Tipe media]. Available :
+http://www.(URL).
+Contoh :
+[1]
+[2]
+Hsu, Y.H. Dan To, K.Y. (2000, Nov 2). Cloning of a cDNA.
+Plant Physiol 122:1457.[terhubung berkala] tersedia:
+http://www.tarweed.com/pgr/PGR00-033.html
+Richmond, A.S., & Cummings, R. (2005). Implementing
+Kolb’s learning styles into online distance education.
+40
+International Journal of Technology in Teaching and
+Learning,
+1(1),
+45-54.
+http://ijttl.sicet.org/issue0501/Richmond.Vol1.Iss1.pp45
+54.pdf. Diakses 28 Oktober 2008.
+[3]
+Schaller, D.T., S. Allison-Bunnel and M. Buron. (2005).
+Learning Styles and Online Interactives, in J. Trant and D.
+Bearman (Eds.). Museums andThe Web 2005: Proceedings,
+Toronto:
+Archives
+& Museum I informatics.
+http://www.archimuse.com/mw2005/papers/schaller/schaller.h
+tml.Diakses 28 Oktober 2008.
+Cara penulisan nama pengarang berjumlah 1 orang, 2 orang, 3-5 orang
+dan lebih dari 5 orang baik dalam buku atau artikel dari situs web
+sama dengan cara penulisan yang dicontohkan dalam jurnal
+41
+Margin Atas
+3 cm
+Lampiran 1. Contoh Halaman Cover Tugas Akhir
+RANCANG BANGUN SISTEM ABSENSI ONLINE
+BERBASIS WEB MENGGUNAKAN PHP DAN  MYSQL
+2x Enter
+LAPORAN TUGAS AKHIR
+2x Enter
+Ditulis untuk Memenuhi Syarat Menyelesaikan
+Pendidikan Program Diploma 3
+1x Enter
+Disusun oleh :
+1x Enter
+BUDI SANTOSO
+NIM : 22020033
+Margin Kiri
+4 cm
+PROGRAM STUDI MANAJEMEN INFORMATIKA
+AKADEMI MANAJEMEN INFORMATIKA DAN KOMPUTER
+AMIK POLIBISNIS
+1x Enter
+TAHUN 2025
+Margin Bawah
+3 cm
+Font : Times
+New Roman
+Size : 14
+Bold
+Uk Logo
+5 cm  x 5 cm
+Font : Times
+New Roman
+Size : 12
+Bold
+Margin Kanan
+3 cm
+Font :
+Times
+New
+Roman
+Size : 14
+Bold
+Lampiran 2. Contoh Halaman Persetujuan Pembimbing
+LEMBAR PERSETUJUAN
+Times New
+Roman 14 pt
+Yang bertanda tangan di bawah ini, dosen pembimbing penulisan Laporan Tugas
+Akhir, dan Ketua Program Studi menyatakan bahwa Laporan Tugas Akhir dari :
+BUDI SANTOSO
+NIM : 22020033
+Dengan Judul :
+RANCANG BANGUN SISTEM ABSENSI ONLINE
+BERBASIS WEB MENGGUNAKAN PHP DAN MYSQL
+Telah diperiksa dan dinyatakan selesai, serta dapat diajukan dalam sidang
+pertanggungjawaban Laporan Tugas Akhir
+Perdagangan, tgl/bulan/tahun
+Disetujui oleh :
+Pembimbing I
+Tanggal Terakhir
+Bimbingan
+Pembimbing II
+Basyit Mubarroq Rambe, M.Kom
+NIDN………………….
+Ahmad Imam Santoso, M.Kom
+NIDN………………….
+Ketua Program Studi Manajemen Informatika
+Husin Sariangsah, M.Kom
+NIDN. 0117098407
+Lampiran 3. Contoh Halaman Pengesahan
+LEMBAR PENGESAHAN
+Yang bertanda tangan di bawah ini, Tim Penguji, dan Direktur AMIK Polibisnis
+menyatakan bahwa Tugas Akhir dari :
+BUDI SANTOSO
+NIM : 22020033
+dengan judul :
+RANCANG BANGUN SISTEM ABSENSI ONLINE
+BERBASIS WEB MENGGUNAKAN PHP DAN MYSQL
+Telah selesai diujikan dan dinyatakan LULUS dalam sidang Tugas Akhir
+Akademi Manajemen Informatika dan Komputer Polibisnis
+Pada Tanggal 10 Mei 2026
+Oleh :
+Tim Penguji :
+Penguji I
+….……………………..
+NIDN………………….
+Disahkan oleh :
+….……………………..
+NIDN………………….
+Direktur AMIK Polibisnis
+Supiah Ningsih, SE., MM
+NIDN. ……………………
+Tanggal Lulus
+Sidang
+Penguji II
+Lampiran 4.Contoh Halaman Pernyataan Orisinalitas
+PERNYATAAN ORISINALITAS
+Saya yang bertanda tangan di bawah ini :
+Nama
+: BUDI SANTOSO
+NIM
+Program Studi
+Menyatakan bahwa :
+1.
+: 22020033
+: Manajemen Informatika
+Sesungguhnya tugas akhir yang saya susun merupakan hasil karya tulis saya
+sendiri. Adapun bahagian-bahagian tertentu dalam tugas akhir yang saya
+peroleh dari hasil karya tulis orang lain, telah saya tuliskan sumbernya
+dengan jelas, sesuai dengan kaidah penulisan ilmiah.
+2.
+Jika dalam pembuatan tugas akhir ini baik pembuatan program tugas akhir
+secara keseluruhan terbukti dibuatkan oleh orang lain, maka saya bersedia
+menerima sanksi yang diberikan akedemik, berupa :
+a.
+Pembatalan tugas akhir dan mengulang penelitian serta mengajukan
+judul yang baru
+b.
+Pencabutan Ijazah yang telah saya terima dan Ijazah tersebut dinyatakan
+tidak sah.
+Demikian surat pernyataan ini saya buat dengan sesungguhnya tanpa ada
+paksaan dari pihak manapun.
+Perdagangan, dd/mm/yy
+Saya yang menyatakan
+Materai
+10000
+Budi Santoso
+NIM : 22020033
+Tanggal
+Bimbingan
+Terakhri
+Lampiran 5. Contoh Halaman Abstrak Bahasa Indonesia
+ABSTRAK
+RANCANG BANGUN SISTEM ABSENSI ONLINE
+BERBASIS WEB MENGGUNAKAN PHP DAN MYSQL
+Oleh : Budi Santoso ( 22020033 )
+Penelitian ini bertujuan untuk merancang dan membangun sistem absensi online
+berbasis web menggunakan PHP dan Mysql guna meningkatkan efisiensi
+pencatatan kehadiran karyawan. Sistem ini dikembangkan untuk menggantikan
+metode manual yang selama ini digunakan, sehingga proses absensi menjadi
+lebih cepat, akurat, dan mudah diakses. Dengan memanfaatkan PHP dan Mysql,
+aplikasi absensi ini dapat diintegrasikan langsung dengan basis data berbasis
+cloud, memungkinkan manajemen untuk memantau kehadiran karyawan secara
+real-time. Hasil implementasi menunjukkan bahwa sistem ini mampu mengurangi
+kesalahan pencatatan, mempercepat rekapitulasi data absensi, serta
+mempermudah proses pengambilan keputusan terkait manajemen sumber daya
+manusia..
+Kata Kunci: Absensi Online, AppSheet, Sistem Informasi, Cloud, Manajemen
+SDM
+Font : Times New Roman
+Style : Italic
+Size : 12
+Minimal 120 kata dan Maksimal 250 kata
+Kata Kunci berkaitan dengan objek penelitian
+maksimal 5 kata kunci yang dipisahkan dengan
+tanda titik koma (;) ditulis dengan huruf kecil
+diurutkan sesuai abjad kecuali singkatan, maka
+dituliskan diurutan paling depan
+Lampiran 6. Contoh Halaman Abstrak Bahasa Inggris
+ABSTRACT
+DESIGN AND DEVELOPMENT OF A WEB-BASED ONLINE
+ATTENDANCE SYSTEM USING PHP AND MYSQL
+By : Budi Santoso ( 22020033 )
+This research aims to design and develop a web-based online attendance system
+using PHP and MySQL to improve the efficiency of employee attendance
+recording. The system is developed to replace the existing manual method,
+making the attendance process faster, more accurate, and easier to access. By
+utilizing PHP and MySQL, this attendance application can be directly integrated
+with a cloud-based database, allowing management to monitor employee
+attendance in real time. The implementation results show that the system is able to
+reduce recording errors, speed up attendance data recapitulation, and facilitate
+decision-making processes related to human resource management.
+Keywords: Online Attendance, PHP, Information System, MySQL, Website
+Font : Times New Roman
+Style : Italic
+Size : 12
+Minimal 120 kata dan Maksimal 250 kata
+Kata Kunci berkaitan dengan objek penelitian
+maksimal 5 kata kunci yang dipisahkan dengan
+tanda titik koma (;) ditulis dengan huruf kecil
+diurutkan sesuai abjad kecuali singkatan, maka
+dituliskan diurutan paling depan
+Lampiran 7. Contoh Kata Pengantar
+KATA PENGANTAR
+Puji dan syukur kepada Tuhan Yang Maha Esa atas kasih-Nya yang telah
+memberikan pengetahuan, pengalaman, kekuatan, dan kesempatan kepada penulis,
+sehingga mampu menyelesaikan laporan tugas akhir ini. Laporan yang berjudul
+“Rancang Bangun Sistem Absensi Online Berbasis Web Menggunaka PHP
+dan MySQL” ini dimaksudkan sebagai salah satu syarat untuk menyelesaikan
+pendidikan program Diploma III AMIK Polibisnis.
+Dalam proses penyusunan laporan Tugas Akhir ini, penulis telah banyak
+mendapat bimbingan, arahan, serta bantuan dari berbagai pihak, baik berupa
+material, spiritual, informasi, maupun administrasi. Oleh karena itu, sudah
+selayaknya penulis menyampaikan terima kasih yang sebesar-besarnya kepada :
+1. Bapak Syafii Efendi., selaku Ketua Yayasan Pendidikan Insan Cerdas;
+2. Ibu Supiah Ningsih, SE.,M.Kom., selaku Direktur AMIK Polibisnis;
+3. Bapak Husin Sariangsah, M.Kom., selaku Ketua Program Studi Teknik
+Komputer AMIK Polibisnis;
+4. Bapak (nama dosen pembimbing 1) selaku Pembimbing 1 penulisan laporan
+tugas akhir;
+5. Bapak (nama dosen pembimbing 2) selaku Pembimbing 2 penulisan laporan
+tugas akhir;
+6. Bapak dan Ibu dosen Program Studi Manajemen Informatika, AMIK
+Polibisnis;
+7. Seluruh civitas akademik AMIK Polibisnis.
+Laporan tugas akhir ini merupakan hasil karya penulis sendiri dan bukan
+merupakan plagiat. Meskipun penulis telah berusaha dengan maksimal, penulis
+menyadari masih terdapat berbagai kekurangan dan kesalahan. Oleh karena itu,
+kritik dan saran yang membangun sangat penulis harapkan untuk perbaikan di
+masa mendatang.
+Akhir kata, penulis menyerahkan segala hasil usaha ini kepada Allah SWT,
+Tuhan Yang Maha Esa, semoga laporan tugas akhir ini dapat diterima serta
+memberikan manfaat bagi siapa pun yang membacanya.
+Perdagangan, Bulan 2026
+Penulis,
+Budi Santoso
+NIM : 22020033
+Diisi bulan ACC
+Tugas Akhir dan
+tidak boleh di
+tanda tangani
+
+DAFTAR ISI
+
+HALAMAN JUDUL ........................................................................................ i
+LEMBAR PERSETUJUAN............................................................................. ii
+LEMBAR PENGESAHAN ............................................................................. iii
+PERNYATAAN ORISINALITAS .................................................................. iv
+ABSTRAK ....................................................................................................... v
+ABSTRACT ..................................................................................................... vi
+KATA PENGANTAR ..................................................................................... vii
+DAFTAR ISI .................................................................................................... viii
+DAFTAR GAMBAR ....................................................................................... ix
+DAFTAR TABEL ............................................................................................ x
+BAB I PENDAHULUAN ................................................................................ 1
+1.1 Latar Belakang Masalah...................................................................... 1
+1.2 Identifikasi Masalah ............................................................................ 3
+1.3 Batasan Masalah ................................................................................. 5
+1.4 Rumusan Masalah ............................................................................... 7
+1.5 Tujuan Penelitian ................................................................................ 8
+1.6 Manfaat Penelitian .............................................................................. 9
+1.7 Sistematika Penulisan ......................................................................... 10
+BAB II TINJAUAN PUSTAKA ...................................................................... 12
+2.1 Sistem Informasi ................................................................................. 12
+2.1.1 Pengertia Sistem........................................................................ 12
+2.1.2 Pengertian Informasi ................................................................. 13
+2.2 Alat Bantu Perancangan ...................................................................... 15
+2.2.1 Ulasan Sistem Informasi / Flowchart Dokumen ....................... 16
+2.2.2 Context Diagram dan DFD ....................................................... 18
+2.2.3 ERD........................................................................................... 20
+2.3 Tinjauan Penelitian ............................................................................. 22
+2.4 Perangkat Lunak Yang Digunakan ..................................................... 24
+2.5 Perangkat Keras Yang Digunakan ...................................................... 26
+BAB III METODOLOGI PENELITIAN......................................................... 30
+Lampiran 8. Contoh Daftar Isi
+
+
+3.1 Kerangka Kerja Penelitian .................................................................. 31
+3.2 Deskripsi Kerangka Kerja ................................................................... 33
+3.3 Metodologi Penelitian ......................................................................... 35
+3.4 Metode Pengumpulan Data ................................................................. 37
+BAB IV ANALISA DAN PERANCANGAN ................................................. 40
+4.1 Pengamatan Sistem Informasi Lama................................................... 40
+4.2 Hasil Pembahasan Terhadap Sistem Informasi Lama......................... 42
+4.3 Usulan Sistem Informasi Baru ............................................................ 44
+4.4 Desain Sistem Informasi Baru ............................................................ 46
+4.5 Context Diagram ................................................................................. 48
+4.6 DFD ..................................................................................................... 50
+4.7 ERD ..................................................................................................... 53
+4.8 Desain Sistem ...................................................................................... 55
+BAB V IMPLEMENTASI DAN HASIL ........................................................ 60
+5.1 Implementasi Sistem ........................................................................... 60
+5.2 Pengujian Sistem ................................................................................. 62
+5.3 Hasil Pengujian ................................................................................... 64
+BAB VI SIMPULAN DAN SARAN ............................................................... 66
+6.1 Simpulan ............................................................................................. 67
+6.2 Saran ................................................................................................... 68
+
+DAFTAR PUSTAKA
+DAFTAR LAMPIRAN
+1. Listing Program
+2. Surat Riset
+3. Surat Balasan Riset dan Instansi
+4. Lembar Konsultasi dengan dosen pembimbing
+5. Daftar Riwayat Hidup
+
+
+DAFTAR GAMBAR
+      Halaman
+Gambar 2.1 Siklus Hidup Pengembangan Sistem............................................ 15
+Gambar 2.2 Tampilan XAMPP ........................................................................ 22
+Gambar 2.3 Tampilan Sublime Text  ............................................................... 23
+Gambar 2.4 Tampilan Halaman Mozila Firefox .............................................. 25
+Gambar 2.5 Kerangka Pemikiran  .................................................................... 27
+Gambar 2.6 Logo PT. PLN  ............................................................................. 30
+Gambar 2.7 Struktur Organisasi  ...................................................................... 32
+Gambar 3.1 Kerangka Kerja Penelitian  .......................................................... 35
+Gambar 4.1 Aliran Sistem Informasi Usulan ................................................... 37
+Gambar 4.2 Usecase Diagram .......................................................................... 39
+Gambar 4.3 Class Diagram  ............................................................................. 42
+Gambar 4.4 Data Flow Diagram  ..................................................................... 44
+Gambar 4.5 Entity Relationship Diagram  ....................................................... 49
+Gambar 4.6 Desain Menu Utama .....................................................................  52
+Gambar 4.7 Desain Input Login .......................................................................  53
+Gambar 4.8 Desain Input Data .........................................................................  55
+Gambar 4.9 Desain Input Nilai ........................................................................  58
+Gambar 4.10 Desain Input Data .......................................................................  59
+Gambar 4.11 Desain Ubah Data.......................................................................  62
+Gambar 4.12 Desain Output .............................................................................  64
+
+Lampiran 9. Contoh Daftar Gambar
+
+
+DAFTAR TABEL
+
+Halaman
+Tabel 2.1 Simbo-Simbol Use Case Diagram ................................................... 15
+Tabel 2.2 Simbol-Simbol Class Diagram ........................................................ 22
+Tabel 2.3 Waktu Penelitian  ............................................................................. 23
+Tabel 2.4 Analisis Masalah .............................................................................. 25
+Tabel 2.5 Analisis Perangkat Lunak  ............................................................... 27
+Tabel 2.6 Tabel User  ....................................................................................... 30
+Tabel 2.7 Tabel Alternatif  ............................................................................... 32
+Tabel 3.1 Pengujian Login  .............................................................................. 35
+Tabel 4.1 Halaman Perhitungan ....................................................................... 37
+Lampiran 10. Contoh Daftar Tabel
+
+Margin Atas
+3 cm
+Lampiran 11. Tentang BAB I
+BAB I
+PENDAHULUAN
+1.1. Latar Belakang Masalah
+Peneliti menguraikan konteks atau situasi yang mendasari munculnya
+pemasalahan yang menjadi fokus penelitian. Konteks permasalahan dapat berupa
+tinjauan historis, ekonomis, sosial, dan kultural. Penggambaran konteks
+permasalahan
+penelitian
+dapat
+dilakukan
+dengan
+cara
+menunjukan
+fenomenafenomena, fakta-fakta empiris atau kejadian aktual dan unik yang terjadi
+dimasyarakat yang sudah terpublikasikan oleh media massa, buku, hasil penelitian
+sebelummya atau sumber lainnya. Peneliti dapat juga menyertakan data statistik
+untuk menunjukan aktualitas dan trend atau perkembangan fenomena yang
+menjadi latar belakang masalah.
+Margin Kiri
+4 cm
+1.2. Identifikasi Masalah
+Peneliti menguraikan berbagai masalah yang mengakibatkan terjadinya
+kesenjangan yang ada. Maslah yang identifikasi dinyatakan dalam betuk
+pernyataan bukan pernyataan.
+1.3. Batasan Masalah
+Batasan masalah merupakan penegasan bagian masalah yang akan
+diselesaikan. Pembatasan masalah dibuat sesuai dengan ruang lingkup penelitian
+yang akan dilakukan dengan mempertimbangkan aspek-aspek metodologis,
+kelayakan dilapangkan (dalam perancangannya dan pembuatan program), dan
+Margin Bawah
+3 cm
+1
+Margin Kanan
+3 cm
+Nomor halaman untuk awal
+BAB ditempatkan di bagian
+tengah bawah
+Nomor halaman
+2
+keterbatasan yang ada pada penulis tanpa mengorbankan kebermaknaan, konsep,
+atau judul yang teliti. Tidak mencantum perangkat lunak yang akan digunakan.
+Lampiran 11. Contoh Daftar Pustaka
+DAFTAR PUSTAKA
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+Alkhairi, P., & Windarto, A. P. (2019). Penerapan K-Means Cluster Pada
+Daerah Potensi Pertanian Karet Produktif di SUmatera Utara. Seminar
+Nasional Teknologi Komputer & Sains (SAINTEKS), 762-767.
+Anshori, I. F., & Nuraini, Y. (2020). Pengelompokan Data Kecelakaan
+Lalu Lintas Di Kota Tasikmalaya Menggunakan Algoritma K-Means.
+Jurnal Responsif, 118-127.
+Astuti, W., & Widodo, D. A. (2016). Pemetaan Tindak Kejahatan Jalanan
+di Kota Semarang Menggunakan Algoritma K-Means Clustering. Jurnal
+Teknik Elekro Vol. 8 No. 1, 5-7.
+Fiska, R. R. (2017). Penerapan Teknik Data Mining dengan Metode
+Support Vector Machine (SVM) untuk Memprediksi Siswa yang
+Berpeluang Drop Out (Studi Kasus di SMKN 1 Sutera). SATIN - Sains
+dan Teknologi Informasi, Vol. 3, No. 1, 15-23.
+Priyatman, H., Sajid, F., & Haldivany, D. (2019). Klasterisasi
+Menggunakan Algoritma K-Means Clustering untuk Mempredikasi Waktu
+Kelulusan Mahasiswa. JEPIN (Jurnal Edukasi dan Penelitian Informatika),
+5(1), 62-66.
+Purwaningsih, E. (2019). Analisis Kecelakaan Berlalu Lintas Di Kota
+Jakarta Dengan Menggunakan Metode K-Means. Jurnal Ilmu Pengetahuan
+Dan Teknologi Komputer, 1-6.
+Ramadhani, N., Rahman, A. F., & Riskiyati, D. (2017). Aplikasi Cluster
+Data Perkara Lalu Lintas Mingguan Di Pengadilan Negeri Pamekasan.
+JURNAL LINK 26(2), 18-24.
+Sari, R. M. (2015). Prediksi Data Anggaran Pendapatan Belanja Daerah
+Menggunakan Algoritma K-Means. SATIN - Sains dan Teknologi
+Informasi, Vol. 1, No. 2 , 73-78.
+Sari, R. W., Wanto, A., & Windarto, A. P. (2018). Implementasi Rapid
+Miner Dengan Metode K-Means (Studi Kasuis: Imunisasi Campak pada
+Balita Berdasarkan Provinsi). KOMIK (Konferensi Nasional Teknologi
+Informasi dan Komputer), 2(1), 224-230.
+[10] Wicaksono, E. A., Kusrini, & Lutfi, E. T. (2017). Analisis Data
+Kerawanan Kecelakaan Lalu Lintas Menggunakan Metode K-Means
+(Studi Kasus Plores Bantul). Seminar Nasional Teknologi Informasi dan
+Multimedia, 109-114. 

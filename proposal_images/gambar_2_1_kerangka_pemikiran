@@ -1,0 +1,31 @@
+digraph KerangkaPemikiran {
+	bgcolor=white fontname="Times New Roman" rankdir=LR size="12,8"
+	node [fontname="Times New Roman" shape=box style=filled]
+	Input [label="INPUT (Masalah)
+    • Sistem manual rentan kecurangan
+    • Kurangnya monitoring real-time
+    • Inefisiensi administrasi
+    • Lemahnya audit trail
+    • Tidak ada analytics" fillcolor="#ffcccc"]
+	Proses [label="PROSES (Pengembangan Sistem)
+    • Hardware Layer (ESP8266, R307, OLED)
+    • Communication Layer (WiFi, REST API)
+    • Application Layer (PHP, MySQL)
+    • Security Layer (Auth, Validation, Logging)" fillcolor="#ccccff"]
+	Output [label="OUTPUT (Sistem)
+    SISTEM ABSENSI
+    BIOMETRIK IoT
+    • Fingerprint auth
+    • Real-time monitoring
+    • Audit trail
+    • Analytics" fillcolor="#ccffcc"]
+	Outcome [label="OUTCOME (Dampak)
+    • Efisiensi administrasi ↑
+    • Akurasi data ↑
+    • Real-time monitoring ✓
+    • Accountability ↑
+    • Analytics capability ✓" fillcolor="#ffffcc"]
+	Input -> Proses [arrowsize=2 style=bold]
+	Proses -> Output [arrowsize=2 style=bold]
+	Output -> Outcome [arrowsize=2 style=bold]
+}

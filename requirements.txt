@@ -1,0 +1,17 @@
+# Requirements untuk Konverter Proposal Tugas Akhir ke Word
+# AMIK Polibisnis 2025
+
+# Library untuk manipulasi dokumen Word
+python-docx==0.8.11
+
+# Library untuk konversi Markdown ke HTML (opsional)
+markdown==3.4.1
+
+# Library untuk image processing (jika ingin generate diagram dengan Python)
+Pillow==9.5.0
+
+# Library untuk generate diagram (opsional)
+# graphviz==0.20.1  # Uncomment jika ingin menggunakan Graphviz
+
+# Library tambahan
+lxml==4.9.2

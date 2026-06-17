@@ -1,0 +1,1210 @@
+SISTEM INFORMASI PENGOLAHAN DATA JADWAL KEGIATAN HARIAN PADA AL-ITTIHADIYAH PERDAGANGAN BERBASIS WEB
+
+TUGAS AKHIR
+
+Diajukan Sebagai Salah Satu Syarat Untuk Menyelesaikan
+Pendidikan Pada Program Studi Diploma III
+Manajemen Informatika
+
+Oleh :
+DINDA AYU SYAHRANI
+NIM : 22020073
+
+
+AKADEMIK MANAJEMEN INFORMATIKA
+KOMPUTER POLIBISNIS
+2025
+
+LEMBAR PESETUJUAN
+
+
+Yang bertanda tangan di bawah ini, dosen pembimbing penulisan Laporan Tugas Akhir, danKetua Program Studi menyatakan bahwa Laporan Tugas Akhir dari :
+
+
+DANA SAPUTRA PURBA
+NIM: 22020046
+
+Dengan judul:
+
+
+SISTEM INFORMASI PENGOLAHAN DATA JADWAL KEGIATAN HARIAN PADA AL-ITTIHADIYAH PERDAGANGAN BERBASIS WEB.
+
+
+telah diperiksa dan dinyatakan selesai, serta dapat diajukan dalam sidang pertanggungjawaban Laporan Tugas Akhir.
+Perdagangan, tgl bln thn
+
+
+
+
+
+
+NIDN:….	NIDN:…….
+
+
+Ketua Program Studi Manajemen Informatika
+
+
+
+Joko Eriyant, M.Kom NIDN: 0122019401
+
+LEMBAR PENGESAHAN
+Yang bertanda tangan di bawah ini, Tim Penguji, dan Direktur AMIKPolibisnis menyatakan bahwa Tugas Akhir dari :
+
+
+DANA SAPUTRA PURBA
+NIM: 22020073
+
+Dengan judul:
+SISTEM INFORMASI PENGOLAHAN DATA JADWAL KEGIATAN HARIAN PADA AL-ITTIHADIYAH PERDAGANGAN BERBASIS WEB.
+Telah selesai diujikan dan dinyatakan lulus dalam sidang ujiantugas akhir Akademi Manajemen Informatika Komputer Polibisnis pada tanggal
+Tgl bln thn
+TIM PENGUJI
+Direktur penguji
+
+
+
+Nama….
+NIDN…..
+Penguji 1	Penguji 2
+
+
+
+Nama….	Nama….
+NIDN…..	NIDN……
+Disahkan Oleh:
+Direktur AMIK Polibisnis
+
+
+
+Donni Nasution, S.E, M.Kom NIDN : 0120107604
+
+PERNYATAAN ORISINILITAS
+
+
+Saya yang bertanda tangan dibawah ini : Nama	: Dinda Syahrani
+NIM	22020073
+Pogram Studi : Manajemen Informatika
+
+
+Menyatakan bahwa:
+1.	Sesungguhnya tugas akhir yang saya susun merupakan hasil karya tulis saya sendiri. Adapun bahagian-bahagian tertentu dalam tugas akhir yang saya peroleh dari hasil karya tulis orang lain, telah saya tuliskan sumbernya dengan jelas, sesuai dengankaidah penulisan ilmiah.
+2.	Jika dalam pembuatan tugas akhir ini baik pembuatan program tugas akhir secara keseluruhan terbukti dibuatkan oleh orang lain, maka saya bersedia menerima sanksi yang diberikan akedemik, berupa :
+a.	Pembatalan	tugas	akhir	dan	mengulang	penelitian	serta mengajukan judul yangbaru
+b.	Pencabutan Ijazah yang telah saya terima dan Ijazah tersebut dinyatakan tidak sah.
+
+
+Demikian surat pernyataan ini saya buat dengan sesungguhnya tanpa ada paksaan dari pihakmanapun.
+
+Perdagangan, Tgl bln thn Saya yang menyatakan:
+
+
+
+Dana Saputra Purba NIM:22020046
+
+ABSTRAK
+SISTEM INFORMASI PENGOLAHAN DATA JADWAL KEGIATAN HARIAN PADA AL-ITTIHADIYAH PERDAGANGAN BERBASIS WEB.
+Oleh : Dinda Syahrani (10.10.2003)
+
+Pengelolaan jadwal kegiatan harian di Al-Ittihadiyah Perdagangan masih dilakukan secara manual, yang menyebabkan berbagai kendala seperti ketidakteraturan data, keterlambatan informasi, dan kesulitan dalam pencatatan serta pencarian data. Hal ini mendorong perlunya sistem yang lebih efisien.
+
+Penelitian ini bertujuan untuk merancang dan membangun sistem informasi berbasis web yang dapat mempermudah admin atau petugas sekolah dalam mencatat, mengelola, dan menyajikan informasi jadwal kegiatan harian dengan lebih cepat dan akurat.
+
+Metode yang digunakan dalam penelitian ini adalah model Waterfall, yang mencakup tahapan analisis kebutuhan, perancangan sistem, implementasi, dan pengujian. Sistem dibangun menggunakan bahasa pemrograman PHP dan database MySQL, dengan antarmuka yang dirancang sederhana agar mudah digunakan.
+
+Hasil pengujian menunjukkan bahwa sistem dapat berfungsi dengan baik, memberikan kemudahan dalam penginputan jadwal, pencarian data, dan pencetakan laporan kegiatan. Pengguna melaporkan peningkatan efisiensi dalam pengelolaan informasi.
+
+Dengan adanya sistem informasi ini, pengelolaan jadwal kegiatan harian di Al-Ittihadiyah Perdagangan menjadi lebih efektif dan efisien, serta mendukung digitalisasi proses administrasi sekolah.
+
+Kata Kunci: Sistem Informasi, Jadwal Kegiatan, Web, PHP, MySQL, Al-Ittihadiyah
+
+KATA PENGANTAR
+
+
+Puji dan syukur saya panjatkan kepada Tuhan Yang Maha Esa atas rahmat dan karunia-Nya sehingga saya dapat menyelesaikan tugas akhir yang berjudul “Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah Perdagangan Berbasis Web” ini dimaksudkan adalah sebagai syarat untuk menyelesaikan pendidikan program Diploma III AMIK Polibisnis. Dalam proses pembuatan laporan Tugas Akhir ini, penulis telah mendapatkan bimbingan dan bantuan dari berbagai pihak, baik berupa material, spiritual, informasi, maupun administrasi. Oleh karena itu, sudah selayaknya penulis menyampaikan terima kasih banyak kepada:
+1.	Bapak Dr. Azi Pratama Pangaribuan, S.H, M.H , selaku Pembina Yayasan Pendidikan Insan Cerdas ;
+2.	Bapak Donni Nasution S.E, M.Kom , selaku Direktur AMIK Polibisnis ;
+3.	Bapak Joko Eriyanto, M.Kom sebagai Ketua Program Studi Manajemen Informatika AMIKPolibisnis ;
+4.	Bapak (nama dosen pembimbing 1) sebagai Pembimbing 1 penulisan laporan tugas akhir;
+5.	Bapak (nama dosen pembimbing 2) sebagai Pembimbing 2 penulisan laporan tugas akhir;
+6.	Bapak dan Ibu dosen Program Studi Manajemen Informatika, AMIK Polibisnis ;
+7.	PT Sei Mangkei Nusantara Tiga, yang telah memberikan izin dan akses terhadap data yang digunakan dalam penelitian ini.
+8.	Orang tua dan Teman-teman, yang selalu memberikan doa, dukungan, semangat dan membantu selama proses penyusunan tugas akhir baik secara langsung maupun tidak langsung dalam proses penelitian dan penyusunan laporan ini
+9.	Seluruh civitas akademik AMIK Polibisnis ;
+
+Laporan tugas akhir ini merupakan hasil dari karya penulis sendiri, bukan merupakan plagiat. Walaupun penulis sudah berupaya semaksimal mungkin, namun penulis juga menyadari kemungkinan terdapat kekurangan dan kesilapan. Oleh sebab itu, penulis sangat mengharapkan saran-saran dan kritikan yang dapat memperbaiki laporan ini. Semoga tulisan ini dapat bermanfaat bagi siapa pun yang membacanya.
+Akhir kata hanya kepada Allah SWT, Tuhan Yang Maha Esa tempat menyerahkan diri, semoga tugas akhir ini dapat diterima sebagai pedoman dan berguna bagi yang membacanya.
+Perdagangan, tgl bln thn Penulis
+
+
+ Dinda Syahrani NIM:22020046
+ 
+DAFTAR ISI
+
+SISTEM INFORMASI PENGOLAHAN DATA JADWAL KEGIATAN HARIAN PADA AL-ITTIHADIYAH PERDAGANGAN BERBASIS WEB	i
+LEMBAR PESETUJUAN	ii
+LEMBAR PENGESAHAN	iii
+PERNYATAAN ORISINILITAS	iv
+ABSTRAK	v
+KATA PENGANTAR	vi
+DAFTAR ISI	viii
+DAFTAR GAMBAR	xi
+DAFTAR TABEL	xii
+BAB I PENDAHULUAN	11
+1.1.	Latar Belakang Masalah	11
+1.2.	Identifikasi Masalah	12
+1.3.	Pembatasan Masalah	12
+1.4.	Perumusan Masalah	12
+1.5.	Tujuan Penelitian	13
+1.6.	Manfaat Penelitian	13
+1.7.	Sistematika Penulisan	14
+BAB 2 TINJAUAN PUSTAKA	16
+2.1.	Sistem Informasi	16
+2.1.1.	Pengertian Sistem	16
+2.1.2.	Pengertian Informasi	16
+2.1.3.	Pengertian Sistem Informasi	16
+2.2.	Alat Bantu Perancangan	16
+2.2.1.	Aliran Sistem Informasi / Flowchart Dokumen	16
+2.2.2.	Context Diagram dan DFD	19
+2.2.3.	ERD (Entity Relationship Diagram)	20
+2.3.	Tinjauan Penelitian	21
+2.4.	Perangkat Lunak Yang Digunakan	21
+2.4.1.	Pengertian MySQL	21
+2.4.2.	Pengertian Web	21
+2.4.3.	Pengertian HTML	21
+2.4.4.	Pengertian PHP	21
+2.4.5.	Pengertian Framework Codeigniter	22
+2.4.6.	Pengertian Visual Studio Code	22
+2.4.7.	Pengertian Xampp	22
+2.5.	Tinjauan Perusahaan	22
+2.5.1.	Sejarah  Perusahaan	22
+2.5.2.	Struktur Organisasi	23
+2.6.	Hipotesis	23
+BAB III METODOLOGI PENELITIAN	24
+3.1.	Kerangka Kerja Penelitian	24
+3.2.	Deskripsi Kerangka Kerja	24
+3.3.	Metodologi Penelitian	26
+3.4.	Metodologi Pengumpulan Data	26
+3.4.1.	Observasi (Pengamatan Langsung)	26
+3.4.2.	Studi Dokumen	26
+BAB IV ANALISA DAN PERANCANGAN	28
+4.1.	Pengamatan Sistem Informasi Lama	28
+4.2.	Hasil Pembahasan Terhadap Sistem Informasi Lama	28
+4.3.	Usulan Sistem Informasi Baru	29
+4.4.	Desain Sistem Informasi Baru	29
+4.4.1.	Context Diagram	29
+4.5.	DFD (Data Flow Diagram)	29
+4.6.	ERD (Entity Relationship Diagram)	33
+4.7.	Desain Sistem Secara Terperinci	34
+4.8.	Desain File / Database	39
+BAB V IMPLEMENTASI DAN HASIL	51
+5.1.	Implementasi Sistem	51
+5.1.1.	Struktur Pengguna	51
+5.1.2.	Menu Sistem	51
+5.2.	Pengujian Sistem	68
+5.2.1.	Masukan (Input) Sistem	68
+5.2.2.	Keluaran (Output) Sistem	77
+5.3.	Hasil Pengujian	80
+5.3.1.	Prosedur Kerja Sistem	81
+5.3.2.	Spesifikasi Kebutuhan Sistem	84
+BAB VI SIMPULAN DAN SARAN	86
+6.1.	Simpulan	86
+6.2.	Saran	86
+DAFTAR PUSTAKA	88
+
+
+ 
+DAFTAR GAMBAR
+ 
+DAFTAR TABEL
+Tabel 2. 1.Simbol DFD	19
+Tabel 2. 2Simbol ERD	20
+
+Tabel 4. 1Tabel Pengumuman	39
+Tabel 4. 2.Tabel Siswa	40
+Tabel 4. 3.Tabel Kelas	41
+Tabel 4. 4.Tabel_Guru	41
+Tabel 4. 5Tabel_Pengguna	42
+Tabel 4. 6,Tabel Pengunjung	43
+
+
+BAB I
+PENDAHULUAN
+
+1.1.	 Latar Belakang Masalah
+Kemajuan teknologi dan komunikasi membuat kebutuhan manusia akan informasi yang cepat dan tepat semakin tinggi. Keadaan ini semakin mendorong manusia untuk terus melakukan berbagai macam percobaan dan penelitian untuk pengembangan maupun penemuan cara-cara baru yang berguna memberikan manfaat lebih untuk mempermudah manusia dalam menjalankan aktivitasnya. Pengolahan data berbasis komputer merupakan suatu sistem pengolahan data menjadi informasi yang berkualitas dan digunakan sebagai alat bantu dalam pengambilan keputusan, koordinasi dan kendali serta visualisasi dan analisis[1].
+Pada saat ini, jadwal kegiatan harian di Al-ittihadiyah perdagangan masih menggunakan sistem sederhana, yaitu menggunakan selembar kertas dan di tempel di papan mading, kemudian saat orang tua murid menjemput anak nya disitulah meraka membaca apa kegiatan besok atau selanjutnya yang akan dilaksanakan anaknya di sekolah. Hal ini tentu saja memiliki banyak kelemahan, diantaranya adalah terjatuh karena lem tidak terlalu lengket dan malasnya orang tua murid harus berduyun-duyun ke area mading. Pada tugas akhir ini menggunakan pengolahan data jadwal kegiatan harian pada Al-ittihadiyah berbasis web yang memang sangat diperlukan untuk mempermudah dalam penyampaian informasi kepada pengguna dengan menggunakan teknologi web.
+Solusi permasalahannya adalah membangun sistem informasi pengolahan data jadwal kegiatan harian berbasis web. merupakan hal yang sangat penting untuk orang tua di rumah, agar mereka dapat mengetahui kegiatan apa saja yang di lakukan anaknya di sekolah[2].
+Berdasarkan masalah tersebut penulis memilih judul “Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan Berbasis Web”.
+
+1.2.	 Identifikasi Masalah
+ Berdasarkan latar belakang tersebut, identifikasi masalah yang dapat dirumuskan adalah:
+1.	Sistem penyampaian jadwal kegiatan harian masih dilakukan secara manual.
+2.	Orang tua kesulitan memperoleh informasi kegiatan anak secara cepat dan tepat.
+3.	Tidak adanya sistem informasi digital untuk pengelolaan jadwal kegiatan di Al-ittihadiyah.
+1.3.	Pembatasan Masalah
+ Agar pembahasan tidak terlalu luas, maka ruang lingkup masalah dalam penelitian ini dibatasi pada:
+1.	Data yang dikelola adalah data jadwal kegiatan harian Al-ittihadiyah perdagangan.
+2.	Sistem dibangun menggunakan bahasa pemrograman PHP dengan editor Sublime Text.
+3.	Database yang digunakan adalah MySQL.
+4.	Sistem ditujukan untuk pengguna internal sekolah dan orang tua siswa.
+1.4.	Perumusan Masalah
+Berdasarkan latar belakang dan identifikasi masalah di atas, maka perumusan masalah dalam penelitian ini adalah Bagaimana membangun sistem informasi berbasis web untuk mengelola jadwal kegiatan harian siswa di Al-ittihadiyahperdagangan agar orang tua dapat mengakses informasi tersebut secara mudah dan cepat?
+1.5.	Tujuan Penelitian
+Tujuan dari penelitian ini adalah:
+Membangun sistem informasi berbasis web untuk pengolahan data jadwal kegiatan harian pada Al-ittihadiyah perdagangan.
+Memberikan kemudahan bagi orang tua dalam mengetahui jadwal kegiatan anak mereka di sekolah.
+Memberikan kemudahan bagi guru dalam menyusun dan mengelola jadwal kegiatan siswa.
+
+1.6.	 Manfaat Penelitian
+Adapun manfaat dari tugas akhir ini adalah sebagai berikut:
+a. Manfaat Teoritis
+1.	Menambah wawasan dan ilmu pengetahuan penulis mengenai pengembangan sistem informasi berbasis web.
+2.	Menjadi referensi penelitian di bidang pengembangan sistem informasi pendidikan.
+b. Manfaat Praktis
+1.	Mempermudah orang tua murid untuk mengetahui jadwal harian anak secara online.
+2.	Membantu guru dan staf Al-ittihadiyah dalam mengelola dan menyampaikan informasi kegiatan secara efisien.
+3.	Meningkatkan komunikasi antara sekolah dan orang tua melalui media digital.
+
+1.7.	 Sistematika Penulisan
+Secara umum tugas akhir ini merupakan laporan-laporan dari proses sebuah sistem diikuti dengan klarifikasi-klarifikasi yang menjelaskan setiap sistem tersebut. Maka penulisan ini disusun ke dalam beberapa bab dan sub bab sebagai berikut:
+BAB 1     PENDAHULUAN
+Pada bab pertama ini berisi tentang latar belakang masalah, identifikasi masalah, pembatasan masalah, perumusan masalah, tujuan penelitian, manfaat penelitian dan sistematika penulisan.
+BAB 2    TINJAUAN PUSTAKA
+Bab kedua ini secara umum memaparkan tentang prinsip-prinsip ilmu teori yang mendukung tugas akhir secara teoritis sehingga dapat dipertahankan kevalidan dan keabsahan data, informasi, maupun istilah-istilah yang terdapat pada tugas akhir ini.
+BAB 3    METODOLOGI PENELITIAN
+Bab ketiga ini memaparkan gambaran dan menjelaskan secara rinci semua urutan pelaksanaan penelitian dalam metode pengumpulan data dan perancangan sistem.
+BAB 4    HASIL DAN PEMBAHASAN
+Bab keempat ini berisi tentang pengamatan sistem informasi lama, hasil pembahasan terhadap sistem informasi lama, usulan sistem informasi baru, desain sistem informasi baru, dan komponen perancangan sistem lainnya.
+BAB 5    KESIMPULAN DAN SARAN
+Bab kelima ini menjelaskan tentang implementasi sistem, pengujian sistem, dan hasil pengujian.
+BAB 6    KESIMPULAN DAN SARAN
+Bab keenam ini menjelaskan tentang kesimpulan dari pembahasan terdahulu dan saran penelitian.
+ 
+BAB 2
+TINJAUAN PUSTAKA
+	Sesuai dengan judul Tugas Akhir penulis “Aplikasi pemesanan aneka buah online berbasis web pada toko Harum manis Perdagangan” maka teori-teori yang dibahas pada Tugas Akhir ini adalah :
+2.1.	Sistem Informasi
+2.1.1.	Pengertian Sistem
+Sistem merupakan kumpulan dari beberapa bagian yang memiliki keterkaitan dan saling bekerja sama serta membentuk suatu kesatuan untuk mencapai tujuan dari sistem tersebut[3].
+2.1.2.	Pengertian Informasi
+Informasi adalah data yang telah diproses dengan suatu cara untuk memberikan arti dan memperbaiki pengambilan keputusan[4].
+2.1.3.	Pengertian Sistem Informasi
+Sistem informasi adalah sistem dapat didefinisikan dengan mengumpulkan, memperoses, menyimpan, menganalisis, menyebarkan informasi untuk tujuan tertentu. Seperti sistem lainnya, sebuah sistem informasi terdiri atas input (data, instruksi) dan output (laporan, kalkulasi)[5].
+2.2.	Alat Bantu Perancangan
+2.2.1.	Aliran Sistem Informasi / Flowchart Dokumen
+Menurut Anhar [2]“Flowchart adalah penyajian yang sistematis tentang proses dan logika dari penggambaran secara grafik atau kegiatan penanganan informasi dari langkah – langkah dan urutan – urutan prosedur dari suatu program”. Berikut adalah simbol – simbol yang terdapat pada flowchart :
+Tabel 2.1 Simbol Flowchart
+(Sumber : Rosaly dan Prasetyo, 2019)
+No	Simbol	Keterangan
+1
+Terminator, simbol yang menandakan awal atau akhir dari program.
+
+2
+Input – Output, simbol yang menandakan masukan atau keluaran dari program.
+
+3
+Process, simbol yang menunjukkan pengolahan data dari program.
+
+
+4
+Decision, simbol pemilihan untuk memutuskan proses yang akan dilakukan selanjutnya.
+
+
+5
+Connector, simbol untuk menyambungkan proses pada lembar kerja yang sama.
+
+
+6
+Connector, simbol untuk menyambungkan proses pada lembar kerja yang berbeda.
+
+7
+Predefine Process, simbol untuk menjalankan suatu sub-program.
+
+
+
+
+8
+Document, simbol untuk menyatakan input berasal dari dokumen atau output akan dicetak di kertas.
+
+
+9
+
+Flow Direction, untuk menghubungkan simbol yang satu dengan yang lain.
+10
+Database, simbol untuk menandakan basis data atau database.
+
+
+11
+Manual Input, simbol untuk menyatakan masukan dilakukan secara manual.
+
+12
+Manual Operation, simbol untuk menandakan proses dilakukan secara manual.
+
+
+13
+Magnetic Tape, simbol untuk menyatakan input berasal dari dokumen atau output akan dicetak di kertas.
+
+
+
+2.2.2.	Context Diagram dan DFD
+Menurut Indrajani [2]“Data Flow Diagram (DFD) adalah sebuah alat yang digambarkan dalam sebuah aliran sampai sebuah sistem data dan kerja atau proses dilakukan dalam sistem tersebut”. Berikut ini merupakan simbol – simbol yang terdapat di dalam DFD :
+Tabel 2. 1.Simbol DFD
+(Sumber : Solikhin, Sobri dan Saputra, 2018)
+No	Simbol	Keterangan
+1
+External Entity, yang melambangkan sebuah objek yang berada diluar sistem, biasanya berupa orang atau perusahaan yang akan memberi input atau menerima output dari sistem.
+2
+Process, kegiatan mengolah data inputan agar dapat diproses dan menghasilkan output.
+
+
+3
+
+Data Store, tempat penyimpanan data.
+4
+	Aliran Data, melambangkan alur data dalam sistem.
+
+
+2.2.3.	ERD (Entity Relationship Diagram)
+Menurut Mata – Toledo dan Cushman [7] “Entity Relationship Diagram (ERD) merupakan representasi grafis dari logika database dengan menyertakan deskripsi detail mengenai seluruh entitas (entity), hubungan (relationship), dan batasan (constraint)”. Entity Relationship Diagram (ERD) digunakan untuk pemodelan basis data relasional. Berikut adalah simbol – simbol yang terdapat pada ERD :
+Tabel 2. 2Simbol ERD
+(Sumber : Solikhin, Sobri dan Saputra, 2018)
+No	Simbol	Keterangan
+1
+Entitas, suatu objek yang dapat diidentifikasi dalam lingkungan pemakai.
+
+2
+Relasi, hubungan yang terjadi antara entitas yang satu dengan yang lainnya.
+
+
+
+3
+
+
+	Atribut, merupakan karakteristik dari suatu entitas.
+
+4
+Garis, menghubungkan antara entitas dan relasi.
+
+
+
+
+2.3.	Tinjauan Penelitian
+Penelitian-penelitian sebelumnya yang menjadi referensi mendukung bahwa penggunaan sistem informasi berbasis web dalam institusi pendidikan sangat membantu dalam penyampaian informasi yang cepat dan efisien. Penelitian oleh [8]menunjukkan bahwa sistem informasi memberikan nilai tambah signifikan dalam efisiensi operasional pendidikan.
+2.4.	Perangkat Lunak Yang Digunakan
+Perangkat lunak yang digunakan dalam pengembangan sistem ini meliputi:
+2.4.1.	Pengertian MySQL
+MySQL adalah sebuah “SQL client/server relational database management system” yang berasal dari Scandinavia. Pada MySQL sudah termasuk SQL server, program client untuk mengakses server, hal–hal yang berguna dalam hal administrasi, dan sebuah “ programming interface” untuk menulis program sendiri [9].
+
+2.4.2.	Pengertian Web
+Web terbagi menjadi dua jenis, yaitu web dinamis dan statis, web statik ialah web yang isinya tidak bisa berubah. Web Dinamis ialah web yang kontennya dapat berubah-ubah setiap saat. Contoh situs web dinamis adalah situs web berita, situs web penjualan [10].
+2.4.3.	 Pengertian HTML
+Hypertext Markup Language ialah suatu bahasa markah yang dipakai dalam membuat suatu tampilan web, berbagai informasi didalam sebuah penjelajahan Internet dan format hiperteks sederhana, ditulis dengan berkas ASCII agar bisa menghasilkan tampilan yang terintegerasi [10].
+2.4.4.	 Pengertian PHP
+PHP sendiri merupakan sebuah bahasa pemrograman yang dipakai untuk membuat coding website dinamis yang memungkinkan kita untuk melakukan update pada website setiap saat. Source code PHP sendiri tidak di tampilkan didalam halaman suatu website dikarenakan PHP diproses dan di olah didalam sebuah server. PHP juga bersifat server side script [10].
+
+2.4.5.	Pengertian Framework Codeigniter
+Codeigniter adalah framework berbasis PHP yang sifatnya open source, dan menggunakan konsep model – view – controller. Codeigniter berada di bawah lisensi MIT License dengan menggunakan Github sebagai tempat berbagi code menjalankannya [11].
+
+2.4.6.	Pengertian Visual Studio Code
+Visual Studio Code adalah Software yang sangat ringan, namun kuat editor kode sumbernya yang berjalan dari desktop. Muncul dengan built-in dukungan untuk JavaScript, naskah dan Node.js dan memiliki array beragam ekstensi yang tersedia untuk bahasa lain, termasuk C ++, C # , Python, dan PHP [12]
+
+2.4.7.	Pengertian Xampp
+XAMPP adalah perangkat lunak bebas, yang mendukung banyak system operasi, merupakan kompilasi dari beberapa program. Fungsinya adalah sebagai server yang berdiri sendiri (localhost), yang terdiri atas program Apache HTTP Server, MySQL database. Nama XAMPP merupakan singkatan dari X (empat system operasi apapun), Apache, MySQL, PHP dan Perl [13].
+
+2.5.	 Tinjauan Perusahaan
+2.5.1.	Sejarah  Perusahaan
+Al-ittihadiyah didirikan tahun 2019 oleh 14 guru yang prihatin terhadap anak-anak usia dini di sekitar Pematang Perdagangan. Dengan dukungan dari Yayasan Ar Rofiq, sekolah ini dibuka dengan model pembelajaran sentra. Sejak awal mendapat sambutan positif dari masyarakat. Izin operasional dikeluarkan oleh Kemenag Provinsi Sumatera Utara pada 21 Juni 2019.
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.5.2.	 Struktur Organisasi
+Struktur organisasi Al-ittihadiyah terdiri dari:
+1.	Ketua Yayasan: Kamaluddin S.Pd.I
+2.	Kepala Sekolah: Dewi Rafika Saragih, S.Pd.I
+3.	Guru-guru kelas
+4.	Tata Usaha: Dinda Friski Lestari
+5.	Komite: Dokter, Psikolog, dan orang tua murid
+Struktur ini mendukung pelaksanaan operasional dan pembelajaran anak-anak secara efektif.
+2.6.	Hipotesis
+Hipotesis dari penelitian ini adalah:
+Dengan adanya sistem informasi pengolahan data jadwal kegiatan harian berbasis web, maka proses penyampaian informasi kepada orang tua murid di Al-ittihadiyah perdagangan akan menjadi lebih cepat, efisien, dan efektif.
+ 
+BAB III
+METODOLOGI PENELITIAN
+Pada bab ini menjelaskan secara rinci tentang semua urutan permasalahan penelitian tentang metode pengumpulan data dan metode perancangan sistem untuk Aplikasi pemesanan aneka buah online berbasis web pada toko harum manis perdagangan.
+
+3.1.	Kerangka Kerja Penelitian
+Kerangka kerja penelitian yang digunakan dalam pengembangan Aplikasi pemesanan aneka buah online berbasis web pada toko harum manis perdagangan ini adalah sebagai berikut:
+1.	Identifikasi masalah
+2.	Pengumpulan data (observasi dan studi dokumen)
+3.	Analisis kebutuhan sistem
+4.	Perancangan basis data
+5.	Perancangan sistem (DFD dan flowchart)
+6.	Perancangan interface
+7.	Implementasi dan pengujian sistem
+8.	Evaluasi dan dokumentasi
+
+3.2.	Deskripsi Kerangka Kerja
+Berikut adalah penjelasan dari masing-masing tahapan dalam kerangka kerja penelitian:
+1.	Pengamatan Awal
+Peneliti melakukan kunjungan langsung ke sekolah untuk melakukan pengamatan awal terhadap sistem informasi manual yang digunakan.
+2.	Identifikasi Kebutuhan Sistem
+Berdasarkan hasil pengamatan dan wawancara, peneliti merinci kebutuhan-kebutuhan yang harus dipenuhi oleh sistem baru, baik dari sisi data maupun fitur.
+3.	Analisis Kelemahan Sistem Lama
+Peneliti mengidentifikasi berbagai kelemahan dari sistem manual, seperti keterbatasan akses informasi, resiko kehilangan data, dan kurangnya efektivitas dalam penyajian informasi ke publik.
+4.	Perancangan Sistem dengan Tools Bantu
+Peneliti menggunakan berbagai alat bantu perancangan seperti diagram konteks, Data Flow Diagram (DFD), Entity Relationship Diagram (ERD), serta desain antarmuka pengguna.
+5.	Penerapan Teknologi Web
+Sistem dikembangkan dengan menggunakan bahasa pemrograman berbasis web seperti PHP, HTML, CSS, JavaScript, serta database MySQL.
+6.	Pengujian Sistem
+Pengujian dilakukan dengan metode black-box testing untuk memastikan bahwa sistem dapat menangani input dan menghasilkan output sesuai dengan yang diharapkan.
+7.	Evaluasi dan Perbaikan
+Berdasarkan hasil uji coba, dilakukan evaluasi terhadap kelemahan dan dilakukan perbaikan agar sistem siap untuk digunakan secara penuh oleh pihak sekolah.
+
+
+3.3.	Metodologi Penelitian
+Metodologi yang digunakan dalam penelitian ini bersifat deskriptif dengan pendekatan kualitatif dan rekayasa sistem. Penelitian dilakukan melalui tahapan sebagai berikut:
+1.	Studi Lapangan: Melakukan observasi langsung di Al-ittihadiyah untuk memahami proses penyampaian informasi saat ini.
+2.	Studi Pustaka: Mengkaji referensi yang relevan dari buku, jurnal, dan penelitian sebelumnya.
+3.	Perancangan Sistem: Membuat rancangan sistem berdasarkan kebutuhan pengguna.
+4.	Implementasi Sistem: Membangun sistem menggunakan bahasa pemrograman PHP dan database MySQL.
+5.	Uji Coba Sistem: Melakukan uji coba dengan pengguna dan mengevaluasi hasilnya.
+3.4.	Metodologi Pengumpulan Data
+Dalam melaksanakan penelitian, penulis melakukan beberapa metode pengumpulan data sebagai berikut:
+
+3.4.1.	Observasi (Pengamatan Langsung)
+Observasi adalah metode pengamatan secara langsung saat penulis melakukan kegiatan penelitian di al-ittihadiyah perdagangan perdagangan pada tanggal 10 Maret 2025 s/d 8 April 2025.
+3.4.2.	Studi Dokumen
+Studi dokumen adalah metode pengumpulan data yang meneliti berbagai macam dokumen yang berguna untuk bahan analisis. Penulis melakukan studi dokumen berupa modul pemesanan yang ada di Toko Harum Manis Perdagangan dan beberapa jurnal penelitian terdahulu yang menunjang penelitian.
+ 
+
+BAB IV
+ANALISA DAN PERANCANGAN
+Pada bab ini dijelaskan tentang pengamatan sistem pengajuan cuti yang sedang berjalan, hasil pembahasan terhadap sistem lama, usulan sistem baru, desain sistem baru, dan komponen perancangan sistem lainnya pada.
+
+4.1.	 Pengamatan Sistem Informasi Lama
+	Sistem informasi jadwal kegiatan harian di Al-ittihadiyah perdagangan masih bersifat manual. Informasi kegiatan hanya ditempel di papan pengumuman (mading). Hal ini menyulitkan orang tua untuk mengakses informasi secara tepat waktu dan dapat menimbulkan kesalahan komunikasi antara sekolah dan orang tua murid.Beberapa kelemahan dari sistem lama:
+1.	Informasi mudah rusak atau terlepas dari papan pengumuman.
+2.	Orang tua harus datang langsung ke sekolah untuk mendapatkan informasi.
+3.	Tidak ada rekaman digital atau arsip sistematis mengenai jadwal kegiatan.
+
+4.2.	Hasil Pembahasan Terhadap Sistem Informasi Lama
+Dari pengamatan terhadap sistem lama, diketahui bahwa proses penyampaian informasi kurang efisien. Ketergantungan pada media fisik dan tidak adanya sistem berbasis digital membuat akses informasi menjadi terbatas dan lambat. Oleh karena itu, perlu dilakukan perancangan sistem berbasis web agar proses distribusi informasi lebih cepat, efisien, dan dapat diakses kapan saja oleh orang tua murid.
+4.3.	Usulan Sistem Informasi Baru
+	Sistem informasi baru yang diusulkan adalah sistem berbasis web untuk pengolahan data jadwal kegiatan harian di Al-ittihadiyah. Sistem ini dapat diakses oleh orang tua melalui internet, sehingga mereka dapat mengetahui aktivitas anak mereka tanpa harus datang ke sekolah.Fitur utama dari sistem:
+1.	Input dan manajemen data kegiatan harian.
+2.	Akses informasi oleh orang tua secara real time.
+3.	Tampilan informasi berupa pengumuman, agenda, dan galeri kegiatan.
+4.	Hak akses terbagi untuk admin dan pengguna umum.
+4.4.	Desain Sistem Informasi Baru
+Desain sistem informasi dilakukan dengan memperhatikan proses bisnis yang berjalan di Al-ittihadiyah. Komponen sistem meliputi: input data, penyimpanan database, dan output informasi yang ditampilkan dalam halaman web.
+4.4.1.	Context Diagram
+	Context Diagram menggambarkan hubungan antara sistem dan entitas luar (pengguna). Dalam diagram ini, terdapat dua entitas utama yaitu admin dan orang tua siswa. Admin melakukan input data kegiatan, sedangkan orang tua hanya melakukan akses informasi.
+
+4.5.	DFD (Data Flow Diagram)
+a.	Perancangan DFD Level 0
+Adapun perancangan DFD level 0 Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan adalah seperti gambar 4.2 sebagai berikut :
+
+Gambar 4.2. DFD Level 0
+Dari gambar 4.2. DFD Level 0 diatas dapat dijelaskan bahwa admin telah melakukan pengisian data untuk masuk kedalam sistem lalu admin menginputkan data dan mengolahnya ke dalam sistem atau output eksekusi program ditunjukan kepada pengguna yang berupa laporan-laporan. Karena dalam sistem ini pengguna hanya sebagai penerima informasi data kegiatan harian Al-ittihadiyah.
+b.	Perancangan DFD Level 1
+Adapun perancangan DFD level 1 Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan adalah seperti gambar 3.8 berikut ini :
+
+Gambar 4.3. DFD Level 1
+Dari gambar DFD Level 1 diatas dijelaskan model proses Perancangan Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan sebagai berikut ini :
+1.	Proses Login Admin
+Admin melakukan login, kemudian data login dikirim ke proses login. Data dari proses login admin disamakan dengan data yang terdapat pada Tabel admin, yang selanjutnya data login dikembalikan ke proses login. Jika username dan password yang dimasukkan sesuai maka admin dapat masuk ke dalam sistem.
+2.	Proses Mengolah Data Berita
+Pada proses mengolah Data Berita, Admin memasukkan Data Berita. Diolah dan disimpan di dalam Database System. Selanjutnya Data Berita tersebut akan dikonfirmasi kepada Admin.
+3.	Proses Mengolah Data Pengguna
+Pada proses mengolah Data Pengguna, Admin memasukkan Data Pengguna. Diolah dan disimpan di dalam Database System. Selanjutnya Data Pengguna tersebut akan dikonfirmasi kepada Admin.
+4.	Proses Mengolah Data Keigatan Harian
+Pada proses mengolah Data  Kegiatan Harian, Admin memasukkan  Data Keigatan Harian. Diolah dan disimpan di dalam Database System. Selanjutnya Data Kegiatan Harian tersebut akan dikonfirmasi kepada Admin.
+5.	Proses Mengolah Data Document Download
+Pada proses mengolah Data Document Download, Admin memasukkan  Data Document Download. Diolah dan disimpan di dalam Database System. Selanjutnya Data Document Download tersebut akan dikonfirmasi kepada Admin.
+6.	Proses Menginput Data Jadwal Galery
+Pada proses mengolah Data  Galery, Admin memasukkan  Data Galery. Diolah dan disimpan di dalam Database System. Selanjutnya Data Galery tersebut akan dikonfirmasi kepada Admin.
+7.	Proses Mengolah Data Guru
+Pada proses mengolah Data  Guru, Admin memasukkan  Data Guru. Diolah dan disimpan di dalam Database System. Selanjutnya Data Guru tersebut akan dikonfirmasi kepada Admin.
+8.	Proses Mengolah Data Kesiswaan
+Pada proses mengolah Data Kesiswaan, Admin memasukkan Data Kesiswaan. Diolah dan disimpan di dalam Database System. Selanjutnya yang akan diteruskan ke proses mengolah Data kesiswaaan yang akan diteruskan ke Kepala admin.
+4.6.	ERD (Entity Relationship Diagram)
+Bentuk dari Entity Relational Diagram dari Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan berbasis web  seperti gambar 4.4. berikut ini.
+
+Gambar 4.4. Entity Relationship Diagram (ERD)
+
+4.7.	 Desain Sistem Secara Terperinci
+	Perancangan Interface bertujuan untuk memenuhi kebutuha¬¬¬n kepada pemakai sistem dan memberikan gambaran yang jelas dari sistem yang akan dibangun menggunakan Macromedia Dreamweaver CS6  dan MySQL Database.
+
+1.	Peracangan Halaman Home Page
+Halaman ini menampilkan Informasi Data Keseluruhan yang tersedia pada Al-ittihadiyah perdagangan . Rancangan  halaman Home Page dapat dilihat pada gambar berikut ini :
+
+Rancangan Halaman Home Page
+
+Rancangan halaman Home Page ini menggunakan beberapa objek antara lain:
+a.	Label digunakan untuk judul halaman, perintah registrasi dan tulisan pengenal dari objek lain.
+b.	TextField digunakan untuk mengisi username dan password.
+c.	Button name digunakan untuk tombol sign in (masuk ke sistem).
+2.	Perancangan Halaman Menu Informasi
+   Halaman Menu Informasi digunakan admin untuk memasukkan data informasi Al-ittihadiyah, Tambah data informasi, ubah data informasi, dan menghapus data informamsi. Rancangan  halaman informasi dapat dilihat pada gambar berikut ini :
+
+
+Gambar  Rancangan Halaman Menu Data Informasi
+Dalam perancangan Halaman Data Informasi ini menggunakan beberapa objek, antara lain:
+a.	Menu digunakan untuk menampilkan menu dari halaman back end.
+b.	Tambah Data  adalah Button yang digunakan untuk menambah data informasi.
+c.	Tabel digunakan untuk menampilkan data dari database.
+3.	Perancangan Halaman Menu Data Pengguna
+Halaman Menu Data Pengguna digunakan admin untuk melihat detail data pengguna, ubah data pengguna, dan menghapus data pengguna. Rancangan  halaman pengguna dapat dilihat pada gambar 3.17 berikut ini :
+
+Rancangan Halaman Menu Data Pengguna
+
+Dalam perancangan Halaman Data Pengguna ini menggunakan beberapa objek, antara lain:
+a.	Menu digunakan untuk menampilkan menu dari halaman back end.
+b.	Tambah Data  adalah Button yang digunakan untuk menambah data pengguna.
+c.	Tabel digunakan untuk menampilkan data dari database.
+4.	Perancangan Halaman Menu Data Agenda Kegiatan Harian
+Halaman Menu Data Agenda Kegiatan Harian digunakan Admin untuk melihat detail data Agenda Kegiatan Harian, ubah data Agenda Kegiataan Harian, dan menghapus data agenda kegiatan harian. Rancangan  halaman agenda kegiatan harian dapat dilihat pada gambar 3.18 berikut ini :
+
+
+Gambar Rancangan Halaman Menu Data Agenda Kegiatan Harian
+
+Dalam perancangan Halaman Data Agenda ini menggunakan beberapa objek, antara lain:
+a.	Menu digunakan untuk menampilkan menu dari halaman back end.
+b.	Tambah Data  adalah Button yang digunakan untuk menambah data agenda.
+c.	Tabel digunakan untuk menampilkan data dari database.
+5.	Perancangan Halaman Menu Data Pengumuman
+  Halaman Menu Data Pengumuman digunakan Admin untuk mengelola data Pengumuman. Rancangan  halaman Pengumuman dapat dilihat pada gambar berikut ini :
+
+
+Gambar Rancangan Halaman Menu Data Pengumuman
+
+Dalam perancangan Halaman Data Pengumuman ini menggunakan beberapa objek, antara lain:
+a.	Menu digunakan untuk menampilkan menu dari halaman back end.
+b.	Tambah Data  adalah Button yang digunakan untuk menambah data Pengumuman.
+c.	Tabel digunakan untuk menampilkan data dari database.
+
+6.	Perancangan Laporan Data Document Download
+Halaman Laporan Data Document Download  digunakan pimpinan untuk mengelola data Document. Rancangan  halaman Document Download dapat dilihat pada gambar berikut ini :
+
+
+Rancangan Halaman Laporan Data Document Download
+
+4.8.	Desain File / Database
+Dalam pembuatan perancangan database Perancangan Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-ittihadiyah perdagangan penulis menggunakan 16 tabel, yaitu sebagai berikut :
+a.	Tabel  Pengumuman
+
+Nama File 	 	: Tabel tbl_pengumuman
+Media 	 	: Hardisk
+Organisasi File 	: Index Sequential
+Primary Key  	: pengumuman_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel 4. 1Tabel Pengumuman
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Pengumuman_id*	Int 	11	Primary Key
+2 	Judul	Varchar	150	Not Null
+3 	Deskripsi	Text	30	Not Null
+4 	Tanggal	Timestamp	20	Not Null
+5 	Authot	Varchar 	60	Not Null
+
+b.	Tabel Siswa
+
+Nama File 	 	: Tabel tbl_siswa
+Media 	 	: Hardisk
+Organisasi File 	: Index Sequential
+Primary File  	: siswa_id
+Struktur 	 	: dapat dilihat pada tabel
+Tabel 4. 2.Tabel Siswa
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Siswa_id*	Int 	11	Primary Key
+2 	Nis	Varchar 	20	Not Null
+3 	Nama	Varchar 	70	Not Null
+4	Jenkel	Varchar	2	Not Null
+5	Kelas_id**	Int	11	Foreign Key
+6	Photo	Varchar	40	Not Null
+
+
+c.	 Tabel Kelas
+Nama File 	 	: Tabel tbl_kelas
+Media 	 	: Hardisk
+Organisasi File 	: Index Sequential
+Primary Key  	: kelas_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel 4. 3.Tabel Kelas
+No 	Nama Field 	Tipe Data 	Size 	Contraint
+1 	Kelas_id*	Int 	11	Primary Key
+2 	Nama	Varchar 	40	Not Null
+
+d.	Tabel Guru
+
+Nama File 	 	: Tabel tbl_guru
+Media 	 	: Hardisk
+Primary Key  	: guru_id
+Struktur 	 	: Dapat dilihat pada tabel
+Tabel 4. 4.Tabel_Guru
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Guru_id*	Int 	11	Primary Key
+2 	Nip	Varchar	30	Not Null
+3 	Nama	Varchar	70	Not Null
+4 	Jenkel	Varchar	2	Not Null
+5 	Kelas_id**	Int	11	Not Null
+6 	Photo	Varchar	40	Not Null
+
+e.	Tabel Pengguna
+
+Nama File 	 	: Tabel tbl_pengguna
+Media 	 	: Hardisk
+Primary Key  	: pengguna_id
+Struktur 	 	: Dapat dilihat pada tabel
+Tabel 4. 5Tabel_Pengguna
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Pengguna_id*	Int 	11	Primary Key
+2 	Nama	Varchar	50	Not Null
+3 	Moto	Varchar	100	Not Null
+4 	Jenkel	Varvhar	2	Not Null
+5 	Username	Varchar	30	Not Null
+6 	Password	Varchar	35	Not Null
+7 	Tentang	Text	-	Not Null
+8 	Email	Varchar	50	Not Null
+9	Nohp	Varchar	20	Not Null
+10	Facebook	Varchar	35	Not Null
+11	Twitter	Varchar	35	Not Null
+12	Linkdin	Varchar	35	Not Null
+13	Status	Int	2	Not Null
+14	Level	Varchar	3	Not Null
+15	Register	Timestamp	-	Not Null
+16	Photo	Varchar	40	Not Null
+
+f.	Tabel Pengunjung
+
+Nama File 	 	: Tabel tbl_pengunjung
+Media 	 	: Hardisk
+Primary Key  	: pengunjung_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel 4. 6,Tabel Pengunjung
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Pengunjung_id*	Int 	11	Primary Key
+2 	Tanggal	Timestamp	-	Not Null
+3 	Ip	Varchar	40	Not Null
+4 	Perangkat	Varchar	100	Not Null
+
+g.	Tabel Tulisan
+
+Nama File 	 	: Tabel tbl_tulisan
+Media 	 	: Hardisk
+Primary Key  	: tulisan_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Tulisan
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Tulisan_id*	Int 	11	Primary Key
+2 	Judul	Varchar	100	Not Null
+3 	Isi	Text	-	Not Null
+4 	Tanggal	Timestamp	-	Not Null
+5	Kategori_id**	Int	11	Foreign Key
+6	Kategori_nama	Varchar	30	Not Null
+7	Views	Int	11	Not Null
+8	Gambar	Varchar	40	Not Null
+9	Pengguna_id**	Int	11	Not Null
+10	Author	Varchar	40 	Not Null
+11	Img_slider	Int	2 	Not Null
+12	Slug	Varchar	200	Not Null
+
+h.	Tabel Album
+
+Nama File 	 	: Tabel tbl_album
+Media 	 	: Hardisk
+Primary Key  	: album_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+
+
+Tabel Album
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	album_id*	Int 	11	Primary Key
+2 	Nama	Varchar	20	Not Null
+3 	Tanggal	Timestamp	-	Not Null
+4 	Pengguna_id**	Int	11	Foreign Key
+5	Author	Varchar	60	Not Null
+6	Count	Int	11	Not Null
+7	Cover	Varchar	40	Not Null
+
+i.	Tabel Testimoni
+
+Nama File 	 	: Tabel tbl_testimoni
+Media 	 	: Hardisk
+Primary Key  	: testimoni_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Pengunjung
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	testimoni_id*	Int 	11	Primary Key
+2 	Nama	Varchar	30	Not Null
+3 	Isi	Varchar	120	Not Null
+4 	Email	Varchar	35	Not Null
+5	Tanggal	Timestamp	-	Not Null
+
+
+j.	Tabel Aktivitas
+
+Nama File 	 	: Tabel tbl_log_aktivitas
+Media 	 	: Hardisk
+Primary Key  	: log_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel 4. 7Tabel Aktivitas
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	log_id*	Int 	11	Primary Key
+2 	Nama	Text	-	Not Null
+3 	Tanggal	Timestamp	-	Not Null
+4 	Ip	Varchar	20	Not Null
+5	Tanggal	Timestamp	-	Not Null
+
+k.	Tabel Inbox
+
+Nama File 	 	: Tabel tbl_inbox
+Media 	 	: Hardisk
+Primary Key  	: inbox_id
+Struktur 	 	: Dapat dilihat pada tabel
+Tabel Inbox
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	inbox_id*	Int 	11	Primary Key
+2 	Nama	Varchar	40	Not Null
+3 	Email	Varchar	60	Not Null
+4 	Kontak	Varchar	20	Not Null
+5	Pesan	Text	-	Not Null
+6	Tanggal	Timestamp	-	Not Null
+7	Status	Int	11	Not Null
+
+l.	Tabel Galeri
+
+Nama File 	 	: Tabel tbl_galeri_id
+Media 	 	: Hardisk
+Primary Key  	: galeri_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Galeri
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	galeri_id*	Int 	11	Primary Key
+2 	Judul	Varchar	60	Not Null
+3 	Tanggal	Timestamp	-	Not Null
+4 	Gambar	Varchar	40	Not Null
+5	Album_id**	Int	11	Not Null
+6	Pengguna_id**	Int	11	Not Null
+7	Author	Varchar	60	Not Null
+
+m.	Tabel files
+
+Nama File 	 	: Tabel tbl_files
+Media 	 	: Hardisk
+Primary Key  	: file_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Files
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	file_id*	Int 	11	Primary Key
+2 	Judul	Varchar	120	Not Null
+3 	Deskripsi	Text	-	Not Null
+4 	Tanggal	Timestamp	-	Not Null
+5	Oleh	Varchar	60	Not Null
+6	Download	Int	11	Not Null
+7	Data	Varchar	120	Not Null
+
+n.	Tabel kategori
+
+Nama File 	 	: Tabel tbl_kategori
+Media 	 	: Hardisk
+Primary Key  	: kategori_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Kategori
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	kategori_id*	Int 	11	Primary Key
+2 	Nama	Varchar	30	Not Null
+3 	Tanggal	Timestamp	-	Not Null
+
+
+o.	Tabel Agenda
+
+Nama File 	 	: Tabel tbl_agenda
+Media 	 	: Hardisk
+Primary Key  	: agenda_id
+Struktur 	 	: Dapat dilihat pada tabel
+
+Tabel Agenda
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Agenda_id*	Int 	11	Primary Key
+2 	Nama	Varchar	200	Not Null
+3 	Tanggal	Timestamp	-	Not Null
+4 	Deskripsi	Text	-	Not Null
+5	Mulai	Date	-	Not Null
+6	Tempat	Varchar	90	Not Null
+7	Waktu	Varchar	30	Not Null
+8	Keterangan	Varchar	200	Not Null
+9	Author	Varchar	60	Not Null
+
+p.	Tabel Komentar
+
+Nama File 	 	: Tabel tbl_komentar
+Media 	 	: Hardisk
+Primary Key  	: komentar_id
+Struktur 	 	: Dapat dilihat pada tabel.
+
+
+Tabel Komentar
+
+No 	Nama Field 	Tipe Data 	Size 	Constraint
+1 	Komentar_id*	Int 	11	Primary Key
+2 	Nama	Varchar	30	Not Null
+3 	Email	Varchar	50	Not Null
+4 	Isi	Varchar	120	Not Null
+5	Tanggal	Timestamp	-	Not Null
+6	Status	Varchar	2	Not Null
+7	Tulisan_id**	Int	11	Foreign Key
+8	Parent	Int	11	Not Null
+
+ 
+BAB V
+IMPLEMENTASI DAN HASIL
+5.1.	 Implementasi Sistem
+Tahap implementasi merupakan proses menerapkan sistem informasi yang telah dirancang ke dalam lingkungan nyata, dalam hal ini adalah Al-Ittihadiyah  Pematang Siantar. Sistem diimplementasikan menggunakan:
+1.	Bahasa Pemrograman: PHP
+2.	Database: MySQL
+3.	Framework: CodeIgniter 3
+4.	Editor: Sublime Text
+5.	Server lokal: XAMPP
+6.	Browser: Google Chrome / Mozilla Firefox
+
+5.1.1.	Struktur Pengguna
+1.	Admin: Bertanggung jawab untuk mengelola data jadwal kegiatan, pengguna, guru, siswa, pengumuman, dan konten lain.
+2.	Orang Tua: Dapat mengakses informasi kegiatan anak melalui halaman publik website.
+
+5.1.2.	Menu Sistem
+Setelah user pertama kali membuka Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar, user akan diarahkan kedalam menu Home.
+1.	Menu Home
+Menu Home berfungsi untuk menampilkan informasi Al-Ittihadiyah  Berbasis Web. Pada menu home pengunjung dapat melihat informasi sekolah yang terdiri dari kontak sekolah, email sekolah, alamat sekolah, foto sekolah, kata sambutan, pengumuman terbaru dan berita terbaru. Pengunjung juga dapat melihat informasi jumlah guru, jumlah siswa, jumlah download document dan jumlah pengumuman terbaru. Tampilannya dapat dilihat pada gambar berikut ini:
+
+
+
+Menu Home
+2.	Menu About
+Menu About berfungsi untuk menampilkan informasi profil Al-Ittihadiyah . Berikut adalah gambar yang menampilkan Menu About :
+
+Menu About
+
+
+3.	Menu Guru
+Menu Guru berfungsi untuk menampilkan informasi data guru pada Al-Ittihadiyah . Berikut adalah gambar  yang menampilkan Menu Guru :
+
+Menu Guru
+4.	Menu Siswa
+Menu Siswa berfungsi untuk menampilkan informasi data siswa pada Al-Ittihadiyah . Berikut adalah gambar  yang menampilkan Menu Siswa :
+
+Menu Siswa
+
+5.	Menu Blog
+Menu Blog berfungsi untuk menampilkan informasi data blog pada Al-Ittihadiyah . Berikut adalah gambar yang menampilkan Menu Blog :
+
+Menu Blog
+
+6.	Menu Pengumuman
+Menu Pengumuman berfungsi untuk menampilkan informasi data pengumuman pada Al-Ittihadiyah . Berikut adalah gambar yang menampilkan Menu Pengumuman :
+
+Menu Pengumuman
+
+7.	Menu Agenda Kegiatan
+Menu Agenda Kegiatan berfungsi untuk menampilkan informasi data agenda kegiatan harian pada Al-Ittihadiyah . Berikut adalah gambar yang menampilkan Menu Agenda Kegiatan :
+
+
+
+
+
+Menu Agenda Kegiatan
+8.	Menu Download
+Menu Download berfungsi untuk menampilkan informasi data download document pada Al-Ittihadiyah . Berikut adalah gambar yang menampilkan Menu Download :
+
+Menu Download
+
+9.	Menu Gallery
+Menu Download berfungsi untuk menampilkan informasi data Gallery pada Al-Ittihadiyah . Berikut adalah gambaryang menampilkan Menu Gallery :
+
+Menu Gallery
+10.	Menu Contact
+Menu Contact berfungsi untuk menampilkan informasi data Contact pada Al-Ittihadiyah . Berikut adalah gambar  yang menampilkan Menu Contact :
+
+Menu Contact
+
+11.	Menu Login
+Menu Form Login  berfungsi untuk masuk kedalam sistem utama pada  Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar. Untuk dapat mengelola data pada Sistem Informasi Pengolahan Data jadwal kegiatan harian Pada Al-Ittihadiyah  tersebut diperlukan Username dan Password yang benar dan sudah tersimpan dalam Database. Jika Username dan Password tersebut tidak benar, maka user tidak dapat masuk ke sistem utama guna mengelola data yang ada dalam sistem. Pada Form Login ini user bisa login sebagai admin. Tampilannya dapat dilihat pada gambar berikut ini:
+
+Menu Login
+Jika Username dan Password tidak sesuai maka akan muncul message yang menyatakan bahwa Password yang dimasukkan salah. Tampilannya dapat dilihat pada gambar berikut ini:
+
+Message gagal Login
+
+12.	Menu Dashboard
+Menu Dashboard adalah halaman untuk admin ketika admin ingin melihat data jumlah pengunjung website dan postingan berita Al-Ittihadiyah  terpopuler. Data tersebut meliputi jumlah pengunjung. Berikut adalah gambar 4.13. yang menampilkan Menu Dashboard :
+
+Menu Dashboard
+
+Pada menu Dashboard terdapat jumlah pengunjung yang mengunjungi website yang tersedia di Al-Ittihadiyah .
+
+13.	Menu List Berita
+Menu List Berita adalah halaman untuk admin ketika admin ingin mengelolah data list berita yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar list berita. Berikut adalah gambar yang menampilkan Menu List Berita :
+
+Menu List Berita
+Pada menu List Berita terdapat Daftar Berita yang tersedia di Al-Ittihadiyah . Admin juga dapa melihat, mengubah, dan menghapus data list berita tersebut.
+
+14.	Menu Kategori Berita
+Menu Kategori Berita adalah halaman untuk admin ketika admin ingin mengelolah data Kategori Berita  yang tersedia di Al-Ittihadiyah . Data tersebut meliputi kategori berita pengguna aplikasi. Berikut adalah gambar  yang menampilkan Menu Kategori Berita  :
+
+Menu Kategori Berita
+
+Pada menu Kategori Berita terdapat Daftar Kategori Berita yang tersedia di Al-Ittihadiyah . Admin juga dapa melihat, mengubah, dan menghapus data kategori berita tersebut.
+
+15.	Menu Data Pengguna
+Menu Data Pengguna admin adalah halaman untuk admin ketika admin ingin mengelolah data pengguna pada Al-Ittihadiyah . Berikut adalah. yang menampilkan Menu Data Pengguna  :
+
+
+Menu Data Pengguna
+Pada menu data pengguna admin. admin dapat mengelolah data pengguna, Admin juga dapat melihat, mengubah, dan menghapus data pengguna tersebut.
+
+16.	Menu Data Agenda Kegiatan
+Menu Data Agenda Kegiatan adalah halaman untuk admin ketika admin ingin mengelolah data agenda Kegiatan yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar agenda. Berikut adalah gambar yang menampilkan Menu Data Agenda Kegiatan :
+
+Menu Data Agenda
+
+Pada menu Data Agenda terdapat Daftar Agenda yang tersedia di Al-Ittihadiyah . Admin juga dapa melihat, mengubah, dan menghapus data agenda tersebut.
+
+17.	Menu Data Pengumuman
+Menu Data Pengumuman adalah halaman untuk admin ketika admin ingin mengelolah data pengumuman yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar pengumuman. Berikut adalah gambar  yang menampilkan Menu Data Pengumuman :
+
+Menu Data Pengumuman
+Pada menu Data Pengumuman terdapat Daftar Pengumuman yang tersedia di Al-Ittihadiyah . Admin juga dapa melihat, mengubah, dan menghapus data pengumuman tersebut.
+
+
+18.	Menu Data Download
+Menu Data Download adalah halaman untuk admin ketika admin ingin mengelolah data download yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar download. Berikut adalah gambar yang menampilkan Menu Data Download :
+
+Menu Data Download
+Pada menu Data Download terdapat Daftar Download yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data download tersebut.
+
+19.	Menu Data Gallery Photos
+Menu Data Gallery Photos adalah halaman untuk admin ketika admin ingin mengelolah data Gallery Photos yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar Gallery Photos. Berikut adalah gambar yang menampilkan Menu Data Gallery Photos :
+
+Menu Data Gallery Photos
+Pada menu Data Gallery Photos terdapat Daftar Gallery Photos yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data Gallery Photos tersebut.
+
+20.	Menu Data Guru
+Menu Data Guru adalah halaman untuk admin ketika admin ingin mengelolah data Guru yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar Guru. Berikut adalah gambar yang menampilkan Menu Data Guru :
+
+Menu Data Guru
+
+Pada menu Data Guru terdapat Daftar Guru yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data Guru tersebut.
+21.	Menu Data Siswa
+Menu Data Siswa adalah halaman untuk admin ketika admin ingin mengelolah data Siswa yang tersedia di Al-Ittihadiyah . Data tersebut meliputi daftar Siswa. Berikut adalah gambar. yang menampilkan Menu Data Siswa :
+
+Menu Data Siswa
+
+Pada menu Data Siswa terdapat Daftar Siswa yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data Siswa tersebut.
+
+22.	Menu Data Inbox
+Menu Data Inbox adalah halaman untuk admin ketika admin ingin mengelolah data Inbox yang tersedia di Al-Ittihadiyah . Data tersebut meliputi Data inbox. Berikut adalah gambar yang menampilkan Menu Data Inbox :
+
+Menu Data Inbox
+Pada menu Data Inbox terdapat Daftar Siswa yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data Inbox tersebut.
+
+23.	Menu Data Komentar
+Menu Data Komentar adalah halaman untuk admin ketika admin ingin mengelolah data Komentar yang tersedia di Al-Ittihadiyah . Data tersebut meliputi Data komentar. Berikut adalah gambar yang menampilkan Menu Data Komentar :
+
+Menu Data Komentar
+
+Pada menu Data komentar terdapat Daftar komentar yang tersedia di Al-Ittihadiyah . Admin juga dapat melihat, mengubah, dan menghapus data komentar tersebut.
+
+5.2.	 Pengujian Sistem
+5.2.1.	Masukan (Input) Sistem
+	Masukan (Input) sistem ini digunakan untuk memasukkan data ke dalam sistem, Adapun  form-form untuk masukan (Input) sistem adalah sebagai berikut :
+1.	Rancangan Interface Master Data
+a.	Form Post Berita
+	Form Post Berita dapat dijalankan dengan memilih menu pada form utama, kemudian pilih Data Berita, maka form Tambah Data Berita akan tampil. Tampilan form Tambah Data Berita dapat dilihat pada gambar berikut ini :
+
+Tampilan form Post Berita
+Kemudian isi data post berita dan pilih Simpan untuk menyimpan data berita Jika ingin membatalkan atau Batal data berita klik salah satu data berita yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data berita yang benar dan klik Simpan untuk menyimpan ulang data berita. Kemudian pilih Hapus untuk menghapus data berita, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+b.	Form Tambah Data Kategori Berita
+Form Data kategori berita dapat dijalankan dengan memilih menu pada form utama, kemudian pilih Data kategori berita, maka  form Data kategori berita akan tampil. Tampilan form Data kategori berita dapat dilihat pada gambar 4.26. berikut ini :
+
+Tampilan form Tambah Data Kategori Berita
+Kemudian isi data Kategori Berita dan pilih Simpan untuk menyimpan data kategori berita, Jika ingin membatalkan atau Batal data Pindah klik salah satu data kategori berita yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data kategori berita yang benar dan klik Simpan untuk menyimpan ulang data kategori berita. Kemudian pilih Hapus untuk menghapus data kategori berita, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+c.	Form Tambah Data Pengguna
+Form data pengguna dapat dijalankan dengan memilih menu pada form tambah pengguna, kemudian pilih data pengguna, maka form data pengguna akan tampil. Tampilkan form data pengguna dapat dilihat pada gambar 4.27. berikut ini :
+
+Tampilan form Tambah Data Pengguna
+Kemudian isi data pengguna dan pilih Simpan untuk menyimpan data pengguna, Jika ingin membatalkan atau Batal data Pindah klik salah satu data pengguna yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data pengguna yang benar dan klik Simpan untuk menyimpan ulang data pengguna. Kemudian pilih Hapus untuk menghapus data pengguna, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+d.	Form Tambah Data Agenda Kegiatan
+Form Data agenda kegiatan dapat dijalankan dengan memilih menu pada form tambah agenda kegiatan, kemudian pilih Data agenda kegiatan, maka  form Data agenda akan tampil. Tampilan form Data agenda dapat dilihat pada gambar  berikut ini :
+
+Tampilan form Tambah Data Agenda Kegiatan
+Kemudian isi data agenda dan pilih Simpan untuk menyimpan data agenda, Jika ingin membatalkan atau Batal data Pindah klik salah satu data agenda yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data agenda yang benar dan klik Simpan untuk menyimpan ulang data agenda. Kemudian pilih Hapus untuk menghapus data agenda, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+e.	Form Tambah Data Pengumuman
+Form Data pengumuman dapat dijalankan dengan memilih menu pada form tambah pengumuman, kemudian pilih Data pengumuman, maka  form Data pengumuman akan tampil. Tampilan form Data pengumuman dapat dilihat pada gambar berikut ini :
+
+Tampilan form Tambah Data Pengumuman
+Kemudian isi data pengumuman dan pilih Simpan untuk menyimpan data pengumuman, Jika ingin membatalkan atau Batal data Pindah klik salah satu data pengumuman yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data pengumuman  yang benar dan klik Simpan untuk menyimpan ulang data pengumuman. Kemudian pilih Hapus untuk menghapus data pengumuman, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+f.	Form Tambah Data Download
+Form Data download dapat dijalankan dengan memilih menu pada form tambah download, kemudian pilih Data download, maka  form Data download akan tampil. Tampilan form Data download dapat dilihat pada gambar 4.30. berikut ini :
+
+Tampilan form Tambah Data Download
+Kemudian isi data download dan pilih Simpan untuk menyimpan data download, Jika ingin membatalkan atau Batal data Pindah klik salah satu data download yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data download  yang benar dan klik Simpan untuk menyimpan ulang data download. Kemudian pilih Hapus untuk menghapus data download, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+g.	Form Tambah Data Album Photo
+Form Data Album Photo dapat dijalankan dengan memilih menu pada form tambah Album Photo, kemudian pilih Data Album Photo, maka  form Data download akan tampil. Tampilan form Data Album Photo dapat dilihat pada gambar berikut ini :
+
+Tampilan form Tambah Data Album Photo
+Kemudian isi data Album Photo dan pilih Simpan untuk menyimpan data Album Photo, Jika ingin membatalkan atau Batal data Pindah klik salah satu data Album Photo yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data Album Photo  yang benar dan klik Simpan untuk menyimpan ulang data Album Photo. Kemudian pilih Hapus untuk menghapus data Album Photo, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+h.	Form Tambah Data Gallery Photo
+Form Data Gallery Photo dapat dijalankan dengan memilih menu pada form tambah Gallery Photo, kemudian pilih Data Gallery Photo, maka  form Data download akan tampil. Tampilan form Data Gallery Photo dapat dilihat pada gambar 4.32. berikut ini :
+
+Tampilan form Tambah Data Gallery Photo
+Kemudian isi data Gallery Photo dan pilih Simpan untuk menyimpan data Gallery Photo, Jika ingin membatalkan atau Batal data Pindah klik salah satu data Gallery Photo yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data Gallery Photo  yang benar dan klik Simpan untuk menyimpan ulang data Gallery Photo. Kemudian pilih Hapus untuk menghapus data Gallery Photo, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+i.	Form Tambah Data Guru
+Form Data Guru dapat dijalankan dengan memilih menu pada form tambah Guru, kemudian pilih Data Guru, maka  form Data guru akan tampil. Tampilan form Data Guru dapat dilihat pada gambar berikut ini :
+
+Tampilan form Tambah Data Guru
+Kemudian isi data Guru dan pilih Simpan untuk menyimpan data Guru, Jika ingin membatalkan atau Batal data Pindah klik salah satu data Guru yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data Guru  yang benar dan klik Simpan untuk menyimpan ulang data Guru. Kemudian pilih Hapus untuk menghapus data Guru, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+j.	Form Tambah Data Siswa
+Form Tambah Data siswa dapat dijalankan dengan memilih menu pada form utama, kemudian pilih Tambah Data siswa, maka  form Data siswa  akan tampil. Tampilan form Data siswa  dapat dilihat pada gambar berikut ini :
+
+Tampilan Form Tambah Data Siswa
+Kemudian isi data Siswa dan pilih Simpan untuk menyimpan data siswa, Jika ingin membatalkan atau Batal data Pindah klik salah satu data siswa yang telah tersimpan dan ingin di edit pada Flexgrid, kemudian masukkan kembali data siswa yang benar dan klik Simpan untuk menyimpan ulang data siswa. Kemudian pilih Hapus untuk menghapus data siswa, klik Hapus untuk membersihkan tampilan di Flexgrid dan klik keluar jika ingin menutup form.
+
+5.2.2.	Keluaran (Output) Sistem
+	Keluaran (Output) sistem berikut berfungsi untuk melihat detail pengumuman, Daftar agenda dan download Pada Sistem Informasi Profil Sekolah Al-Ittihadiyah  Berbasis Web. Tampilan output sistem berikut dapat dilihat dibawah ini :
+1.	Menu Pengumuman
+Menu pengumuman adalah halaman untuk mengolah data pengumuman Berikut adalah gambar yang menampilkan form data pengumuman:
+
+Menu Data Pengumuman
+
+Pada menu data pengumuman admin dapat mengelola data pengumuman berupa tambah data pengumuman, edit data pengumuman, dan hapus pengumuman.
+
+2.	Menu Agenda Kegiatan
+Menu agenda kegiatan adalah halaman untuk mengolah data agenda Berikut adalah gambar yang menampilkan form data agenda :
+
+Menu Data Agenda kegiatan
+
+Pada menu data agenda admin dapat mengelola data agenda berupa tambah data agenda, edit data agenda, dan hapus agenda.
+
+3.	Menu Download Document
+Menu download document adalah halaman untuk mengolah data download document Berikut adalah gambar yang menampilkan form data download document :
+
+Menu Data Download Document
+Pada menu data download admin dapat mengelola data download berupa tambah data download, edit data download, dan hapus download document.
+Pengujian dilakukan untuk memastikan bahwa sistem berjalan sesuai fungsi yang dirancang. Metode pengujian yang digunakan adalah Black Box Testing, di mana setiap fitur diuji berdasarkan input dan output tanpa memperhatikan struktur internal kode.
+1.	Hasil Pengujian Fitur:
+No	Fitur yang Diuji	Hasil Pengujian	Keterangan
+1	Form Login Admin	Berfungsi dengan baik	Validasi berhasil/salah
+2	Input Data Jadwal Kegiatan	Berfungsi dengan baik	Data tersimpan di database
+3	Pengelolaan Data Pengumuman	Berfungsi dengan baik	CRUD berjalan normal
+4	Tampilan Informasi Kegiatan di Web	Berfungsi dengan baik	Dapat diakses user umum
+5	Manajemen Data Siswa dan Guru	Berfungsi dengan baik	Tampil, tambah, edit, hapus
+6	Upload Galeri Foto dan File Download	Berfungsi dengan baik	File tersimpan & bisa diakses
+7	Navigasi dan Antarmuka	Responsif dan jelas	Akses cepat dan intuitif
+
+
+5.3.	 Hasil Pengujian
+Berdasarkan pengujian yang dilakukan, sistem informasi pengolahan data jadwal kegiatan harian pada Al-Ittihadiyah  Pematang Siantar dapat berjalan dengan baik dan sesuai dengan kebutuhan pengguna.Beberapa hasil nyata dari sistem yang telah diimplementasikan:
+1.	Orang tua dapat mengetahui jadwal kegiatan anak secara online melalui website.
+2.	Guru dapat memasukkan jadwal kegiatan dengan lebih mudah dan sistematis.
+3.	Admin dapat mengelola data sekolah secara terpusat.
+4.	Website menampilkan pengumuman, agenda, galeri, dan informasi penting lainnya secara real-time.
+
+5.3.1.	Prosedur Kerja Sistem
+	Adapun prosedur kerja Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar ini adalah sebagai berikut:
+1.	User menggunakan komputer untuk memulai start sistem.
+2.	Setelah di jalankan akan tampil menu home yang berisikan informasi profil sekolah pada Al-Ittihadiyah , pada menu home juga terdiri beberapa sub menu yaitu menu about, guru, siswa, blog, pengumuman, agenda, download, gallery dan contact.
+3.	User bisa login kedalam aplikasi dengan cara masuk kedalam form login, Setelah form login di jalankan akan tampil Form menu login dan masukkan username dan password yang anda miliki. Jika anda username dan password anda telah terdaftar didalam database sistem makan anda akan masuk kedalam Form Utama jika tidak akan ada pesan username dan password anda salah.
+4.	Selanjutkan akan terdapat menu-menu pada Form Utama yang selanjutnya digunakan untuk menginput data yang terdiri dari sub menu master data dan data pengumuman. Alur kerja sistem dapat dilihat pada gambar berikut ini :
+
+
+Alur Prosedur Kerja Sistem
+
+
+5.3.2.	Spesifikasi Kebutuhan Sistem
+Kebutuhan sistem dalam Sistem Informasi Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar ini meliputi kebutuhan software dan kebutuhan hardware.
+1.	Kebutuhan Software
+Kebutuhan software diantaranya:
+a.	Framework Codeigniter 3 sebagai aplikasi bahasa pemrograman yang digunakan.
+b.	MySQL sebagai aplikasi database pemrograman.
+2.	Kebutuhan Hardware
+Untuk menjadikan Sistem Informasi  Pengolahan Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar dengan menggunakan Dreamweaver Cs 6 dan Database MySQL menjadi sistem yang cukup baik, maka PC yang mengoperasikan Aplikasi ini harus berteknologi multimedia dan memiliki komponen perangkat keras minimal yaitu:
+a.	Prosesor minamal Core I3
+b.	Memori 2 GB (4 GB jika menggunakan virtual machine)
+c.	Hardisk Minimal 80 Gb
+Adapun kelemahan dan kelebihan dari sistem ini adalah sebagai berikut:
+3.	Kelemahan Sistem
+Adapun Kelemahan nya adalah Sistem ini bersifat single user.
+
+
+4.	Kelebihan Sistem
+Adapun kelebihan sistem ini adalah dengan sistem ini akan mempercepat dan mempermudah dalam mengolah Data Data Jadwal Kegiatan Harian Pada Al-Ittihadiyah  Pematang Siantar.
+ 
+BAB VI
+SIMPULAN DAN SARAN
+6.1.	 Simpulan
+Berdasarkan hasil analisis, perancangan, implementasi, dan pengujian yang telah dilakukan terhadap sistem informasi pengolahan data jadwal kegiatan harian pada RA Al Falah Pematang Siantar berbasis web, maka dapat diambil beberapa simpulan sebagai berikut:
+1.	Sistem informasi yang dikembangkan dapat memberikan solusi terhadap permasalahan penyampaian informasi kegiatan harian anak yang sebelumnya dilakukan secara manual menggunakan papan mading.
+2.	Dengan adanya sistem informasi berbasis web ini, pihak sekolah dapat lebih mudah dan cepat dalam menginput serta menyampaikan informasi kegiatan harian anak kepada orang tua murid.
+3.	Sistem ini juga membantu orang tua dalam memperoleh informasi secara online, sehingga mereka dapat memantau kegiatan anak-anak tanpa harus datang langsung ke sekolah.
+4.	Proses pengolahan data menjadi lebih terstruktur, terdokumentasi dengan baik, dan dapat dikembangkan lebih lanjut untuk keperluan lain seperti kehadiran, nilai, atau komunikasi internal sekolah.
+6.2.	 Saran
+Untuk meningkatkan kinerja dan pengembangan sistem di masa yang akan datang, penulis memberikan beberapa saran sebagai berikut:
+1.	Evaluasi Sistem Secara Berkala
+Diperlukan evaluasi secara rutin terhadap penggunaan sistem untuk mengetahui kelemahan, kebutuhan tambahan, atau perbaikan yang perlu dilakukan.
+2.	Pelatihan untuk Admin atau Operator Sekolah
+Diperlukan pelatihan kepada guru atau staf yang ditugaskan mengelola sistem agar dapat memanfaatkan semua fitur yang tersedia dengan maksimal dan meminimalkan kesalahan.
+3.	Integrasi Sistem Tambahan
+Pengembangan lebih lanjut dapat dilakukan dengan menambahkan fitur-fitur seperti manajemen kehadiran, catatan perkembangan siswa, laporan bulanan, atau notifikasi langsung melalui aplikasi pesan seperti WhatsApp atau email.
+4.	Keamanan Sistem
+Sistem perlu ditingkatkan dari sisi keamanan data, seperti penggunaan sistem enkripsi password, validasi input form, serta backup data secara berkala untuk mencegah kehilangan data.
+ 
+DAFTAR PUSTAKA
+[1]	H. Agustin, “Sistem Informasi Manajemen Menurut Prespektif Islam’,” J. Tabarru’ Islam. Bank. Financ., vol. 1, no. 1, pp. 63–70, doi: 10.25299/jtb.2018.vol1(1).2045.
+[2]	D. S. Cahyono, F. Nugrahanti, and A. T. Hendrawan, “Aplikasi pemasaran berbasis website pada percetakan morodadi komputer magetan,” Pros. Semin. Nas. Teknol. Inf. dan Komun., vol. 2, no. 1, pp. 129–134, 2019.
+[3]	A. W. Putri and S. Saepudin, “Perancangan Enterprise Architecture Sistem Informasi Toko Buah Berbasis Website dengan Framework TOGAF ADM.” [Online]. Available: https://tunasbangsa.ac.id.
+[4]	L. V Ranti and R. Rosnelly, “Sistem Informasi Penjualan Bibit Parfum Refill Online dengan Pendekatan CRM.” [Online]. Available: https://kti.potensi-utama.org.
+[5]	C. Rofiah and E. Pancaningrum, “Pelatihan Pemasaran Online Berbasis Media Sosial sebagai Upaya Peningkatan Pendapatan Peserta Kepala Rumah Tangga Perempuan di Desa Gedangan,” Comvice J. Community Serv., [Online]. Available: https://ejournal.stiedewantara.ac.id.
+[6]	R. Rosaly and A. Prasetyo, “Pengertian Flowchart Beserta Fungsi dan Simbol-simbol Flowchart yang Paling Umum Digunakan,” Https://Www.Nesabamedia.Com, vol. 2, p. 2, 2019, [Online]. Available: https://www.nesabamedia.com/pengertian-flowchart/https://www.nesabamedia.com/pengertian-flowchart/.
+[7]	I. Solikhin, M. Sobri, and R. Saputra, “Sistem Informasi Pendataan Pengunjung Perpustakaan (Studi kasus : SMKN 1 Palembang),” J. Ilm. Betrik, vol. 9, no. 03, pp. 140–151, 2018, doi: 10.36050/betrik.v9i03.40.
+[8]	Y. Heriyanto, “Perancangan Sistem Informasi Rental Mobil Berbasis Web Pada PT.APM Rent Car’,” J. Intra-Tech, vol. 2, no. 2, pp. 64–77.
+[9]	Bahagia, D. Satria, and H. Ahmadian, “Perancangan Sistem Informasi Manajemen Data Korban Bencana Berbasis Mobile Android,” J. Manaj. dan Akunt., vol. 3, no. 2, pp. 22–30, 2017.
+[10]	I. S. Putra, F. Ferdinandus, and M. Bayu, “Sistem Pendukung Keputusan Pemilihan Paket Pernikahan Dengan Metode Saw Berbasis Web,” CAHAYAtech, vol. 8, no. 2, p. 136, 2019, doi: 10.47047/ct.v8i2.50.
+[11]	D. Mediana, “Rancang Bangun Aplikasi Helpdesk (A-Desk) Berbasis Web Menggunakan Framework Laravel ( Studi Kasus di PDAM Surya Sembada Kota Surabaya ),” J. Manaj. Inform., vol. 8, no. 2, pp. 75–81, 2018, [Online]. Available: http://ejournal.ukrida.ac.id/ojs/index.php/TIK/article/view/1495/1617.
+[12]	D. Hidayatullah, “Bab Ii Landasan Teori,” J. Chem. Inf. Model., vol. 53, no. 9, pp. 8–24, 2018.
+[13]	D. Priyanti, “Sistem Informasi Data Penduduk Pada Desa Bogoharjo Kecamatan Ngadirojo Kabupaten Pacitan,” IJNS - Indones. J. Netw. Secur., vol. 2, no. 4, p. 56, 2013.
+
+

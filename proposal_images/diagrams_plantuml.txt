@@ -1,0 +1,429 @@
+# ============================================
+# FILE PLANTUML UNTUK DIAGRAM SISTEM ABSENSI
+# Copy-paste ke http://www.plantuml.com/plantuml/ untuk generate gambar
+# ============================================
+
+# -------------------------------------------
+# 1. DIAGRAM USE CASE
+# -------------------------------------------
+@startuml use_case_diagram.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+skinparam handwritten false
+skinparam packageStyle rectangle
+
+rectangle "Sistem Absensi Biometrik IoT" {
+
+  usecase "UC-01:\nLogin/Logout" as UC1
+  usecase "UC-02:\nKelola Personel" as UC2
+  usecase "UC-03:\nRegistrasi Sidik Jari" as UC3
+  usecase "UC-04:\nScan Absensi" as UC4
+  usecase "UC-05:\nMonitoring Dashboard" as UC5
+  usecase "UC-06:\nFilter & Search" as UC6
+  usecase "UC-07:\nGenerate Laporan" as UC7
+  usecase "UC-08:\nView Analytics" as UC8
+  usecase "UC-09:\nView Logs" as UC9
+  usecase "UC-10:\nDevice Polling" as UC10
+
+  UC3 ..> UC2 : <<include>>
+  UC7 ..> UC6 : <<include>>
+  UC9 ..> UC5 : <<extend>>
+}
+
+actor "Admin\n(Kapolsek)" as Admin #LightGreen
+actor "Personel\n(Anggota Polsek)" as Personel #LightBlue
+actor "Device\n(NodeMCU IoT)" as Device #LightYellow
+
+Admin --> UC1
+Admin --> UC2
+Admin --> UC3
+Admin --> UC5
+Admin --> UC6
+Admin --> UC7
+Admin --> UC8
+Admin --> UC9
+
+Personel --> UC4
+Device --> UC4
+Device --> UC10
+
+@enduml
+
+
+# -------------------------------------------
+# 2. DIAGRAM ERD (Entity Relationship)
+# -------------------------------------------
+@startuml erd_diagram.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+entity "users" as users {
+  * id : INT <<PK>> <<AI>>
+  --
+  * name : VARCHAR(100)
+  * finger_id : INT <<UNIQUE>>
+  email : VARCHAR(100)
+  phone : VARCHAR(20)
+  add_fingerid : TINYINT
+  del_fingerid : TINYINT
+  status : TINYINT
+  created_at : TIMESTAMP
+}
+
+entity "attendance" as attendance {
+  * id : INT <<PK>> <<AI>>
+  --
+  * user_id : INT <<FK>>
+  * checkin_time : DATETIME
+  checkout_time : DATETIME
+}
+
+entity "system_logs" as system_logs {
+  * id : INT <<PK>> <<AI>>
+  --
+  user_id : INT <<FK>>
+  * action : VARCHAR(50)
+  description : TEXT
+  ip_address : VARCHAR(45)
+  user_agent : TEXT
+  created_at : TIMESTAMP
+}
+
+entity "device_logs" as device_logs {
+  * id : INT <<PK>> <<AI>>
+  --
+  device_id : VARCHAR(50)
+  * action : VARCHAR(50)
+  finger_id : INT
+  status : VARCHAR(20)
+  message : TEXT
+  ip_address : VARCHAR(45)
+  created_at : TIMESTAMP
+}
+
+entity "api_logs" as api_logs {
+  * id : INT <<PK>> <<AI>>
+  --
+  * endpoint : VARCHAR(100)
+  * method : VARCHAR(10)
+  request_data : TEXT
+  response_data : TEXT
+  ip_address : VARCHAR(45)
+  response_time_ms : INT
+  created_at : TIMESTAMP
+}
+
+users ||--o{ attendance : "1:N"
+users ||--o{ system_logs : "1:N"
+
+@enduml
+
+
+# -------------------------------------------
+# 3. DIAGRAM DFD LEVEL 0 (CONTEXT)
+# -------------------------------------------
+@startuml dfd_level0_context.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+rectangle "SISTEM ABSENSI BIOMETRIK IoT" as System #LightBlue {
+  database "biometricattendance" as DB #LightYellow
+}
+
+actor "ADMIN\n(Kapolsek/Petugas)" as Admin #LightGreen
+actor "PERSONEL\n(Anggota Polsek)" as Personel #LightPink
+actor "DEVICE\n(NodeMCU IoT)" as Device #LightYellow
+
+Admin --> System : "Login Credentials\nPersonel Data\nCommands"
+System --> Admin : "Reports\nDashboard Data\nNotifications"
+
+Personel --> System : "Fingerprint Scan"
+
+Device --> System : "HTTP Requests\n(Device Polling)"
+System --> Device : "Device Commands\n(add-id, del-id)"
+
+System <--> DB : "Query/Update"
+
+@enduml
+
+
+# -------------------------------------------
+# 4. DIAGRAM DFD LEVEL 1 (DECOMPOSITION)
+# -------------------------------------------
+@startuml dfd_level1_decomposition.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+actor "Admin" as Admin #LightGreen
+actor "Personel" as Personel #LightPink
+actor "Device" as Device #LightYellow
+
+rectangle "Proses" {
+  usecase "P1:\nAutentikasi" as P1 #LightBlue
+  usecase "P2:\nManajemen\nPersonel" as P2 #LightBlue
+  usecase "P3:\nEnrollment\nSidik Jari" as P3 #LightBlue
+  usecase "P4:\nAbsensi\nBiometrik" as P4 #LightBlue
+  usecase "P5:\nGenerate\nLaporan" as P5 #LightBlue
+}
+
+database "D1: Admin\nData" as D1 #LightYellow
+database "D2: Users\nData" as D2 #LightYellow
+database "D3: Users\n(Status)" as D3 #LightYellow
+database "D4: Attendance\nData" as D4 #LightYellow
+database "D5: Reports\nData" as D5 #LightYellow
+database "D6: System\nLogs" as D6 #LightYellow
+
+Admin --> P1
+Admin --> P2
+Admin --> P5
+
+Personel --> P4
+Device --> P3
+Device --> P4
+
+P1 --> D1
+P2 --> D2
+P2 --> D3
+P3 --> D3
+P4 --> D4
+P4 --> D6
+P5 --> D5
+P5 --> D4
+
+P1 --> D6 : "Log"
+P2 --> D6 : "Log"
+P3 --> D6 : "Log"
+P4 --> D6 : "Log"
+P5 --> D6 : "Log"
+
+@enduml
+
+
+# -------------------------------------------
+# 5. DIAGRAM ACTIVITY - PROSES ABSENSI
+# -------------------------------------------
+@startuml activity_diagram_absensi.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+start
+
+:Personel Tempelkan Jari
+pada Sensor;
+
+:Sensor Optical
+Capture Image;
+
+:Matching Algorithm
+(1:N Identification);
+
+if (Valid?) then (YES)
+  :Cek Status Absensi
+  Terakhir di Database;
+
+  if (Sudah Check-in?) then (YES)
+    :PROSES CHECK-OUT
+    Update: checkout_time = NOW();
+  else (NO)
+    :PROSES CHECK-IN
+    Insert: checkin_time = NOW();
+  endif
+
+  :Tampilkan Feedback di OLED
+  "Welcome {Name} - Check-in: {Time}"
+  atau "Goodbye {Name} - Out: {Time}";
+
+  :Catat Log Aktivitas
+  - device_logs
+  - api_logs;
+
+else (NO)
+  :Tampil Error Invalid;
+  stop
+endif
+
+stop
+
+@enduml
+
+
+# -------------------------------------------
+# 6. DIAGRAM SEQUENCE - CHECK-IN
+# -------------------------------------------
+@startuml sequence_diagram_checkin.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+skinparam sequenceArrowThickness 2
+
+actor "Personel" as Personel #LightGreen
+participant "Device\n(NodeMCU)" as Device #LightBlue
+participant "Sensor\n(R307)" as Sensor #Orange
+participant "Server\n(PHP)" as Server #LightPink
+database "Database\n(MySQL)" as DB #Purple
+
+Personel -> Device : Tempelkan Jari
+activate Device
+
+Device -> Sensor : Capture Image
+activate Sensor
+
+Sensor --> Device : Return finger_id
+deactivate Sensor
+
+Device -> Server : POST FingerID={id}
+activate Server
+
+Server -> DB : SELECT * FROM users
+activate DB
+
+DB --> Server : Return user data
+deactivate DB
+
+Server -> DB : SELECT * FROM attendance
+activate DB
+
+DB --> Server : Return status
+deactivate DB
+
+Server -> DB : INSERT attendance
+activate DB
+
+DB --> Server : Success
+deactivate DB
+
+Server --> Device : Response "login{Nama}"
+deactivate Server
+
+Device --> Personel : Display OLED
+
+Device -> Server : INSERT logs
+
+@enduml
+
+
+# -------------------------------------------
+# 7. DIAGRAM SEQUENCE - ENROLLMENT
+# -------------------------------------------
+@startuml sequence_diagram_enrollment.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+actor "Admin" as Admin #LightGreen
+participant "Browser" as Browser #LightBlue
+participant "Server\n(PHP)" as Server #LightPink
+database "Database" as DB #Purple
+participant "Device" as Device #Orange
+participant "Sensor" as Sensor #Yellow
+
+Admin -> Browser : Tambah Personel
+activate Browser
+
+Browser -> Server : POST data personel
+activate Server
+
+Server -> DB : INSERT users
+activate DB
+
+DB --> Server : OK
+deactivate DB
+
+Server --> Browser : Redirect Manage
+
+loop Polling
+  Device -> Server : POST Get_Fingerid
+  activate Server
+
+  Server -> DB : SELECT finger_id
+  activate DB
+
+  DB --> Server : Return finger_id
+  deactivate DB
+
+  Server --> Device : Response "add-id{X}"
+  deactivate Server
+end
+
+Device -> Sensor : Initiate enrollment
+
+Sensor <-> Personel : Scan Jari 2x
+
+Sensor --> Device : Match OK
+
+Device -> Server : POST confirm_id
+activate Server
+
+Server -> DB : UPDATE users status=1
+activate DB
+
+DB --> Server : OK
+deactivate DB
+
+Server --> Device : "Fingerprint Added"
+deactivate Server
+
+Device -> Sensor : Store template
+
+@enduml
+
+
+# -------------------------------------------
+# 8. DIAGRAM ARSITEKTUR THREE-TIER
+# -------------------------------------------
+@startuml arsitektur_three_tier.png
+!theme cerulean-outline
+
+skinparam backgroundColor #FEFEFE
+
+package "TIER 1: PHYSICAL LAYER\n(Device Layer)" #LightBlue {
+  rectangle "NodeMCU\nESP8266" as MCU #LightBlue
+  rectangle "Sensor\nR307/AS608" as Sensor #LightGreen
+  rectangle "OLED\nSSD1306" as OLED #LightYellow
+
+  MCU <-> Sensor : "UART\n(TX/RX)"
+  MCU <-> OLED : "I2C\n(SDA/SCL)"
+}
+
+package "TIER 2: MIDDLEWARE LAYER\n(Communication Layer)" #LightGreen {
+  cloud "WiFi Network\n(LAN)" as WiFi #LightGreen
+  rectangle "REST API\ngetdata.php" as API #LightYellow
+
+  MCU -> WiFi : "HTTP Request"
+  WiFi -> API : "WiFi Protocol"
+}
+
+package "TIER 3: APPLICATION LAYER\n(Presentation & Business Logic)" #LightYellow {
+  rectangle "Apache\nWeb Server" as Apache #LightPink
+  rectangle "PHP\nInterpreter" as PHP #LightBlue
+  rectangle "MySQL\nDatabase" as MySQL #LightPurple
+  rectangle "Frontend\n(HTML/CSS/JS)" as Frontend #LightGreen
+
+  API -> Apache : "HTTP"
+  Apache -> PHP : "Script"
+  PHP -> MySQL : "SQL Query"
+  PHP -> Frontend : "Render"
+}
+
+actor "Admin" as Admin #LightGreen
+actor "Personel" as Personel #LightBlue
+
+Personel -> MCU : "Scan Fingerprint"
+Admin -> Frontend : "Browser Access"
+
+@enduml
+
+
+# ============================================
+# INSTRUKSI PENGGUNAAN:
+# 1. Copy salah satu @startuml...@enduml block
+# 2. Paste ke http://www.plantuml.com/plantuml/
+# 3. Klik Submit untuk generate diagram
+# 4. Download sebagai PNG/SVG/PDF
+# 5. Simpan ke folder proposal_images/
+# ============================================
